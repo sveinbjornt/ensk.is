@@ -2797,6 +2797,7 @@ spritz
 aperiodicity
 diachronic
 canoodle
+canoodling
 polychronic
 cherished
 bustling
@@ -5216,7 +5217,6 @@ hatching
 kickstart
 denormalize
 tiebreaker
-westside
 arouse (endurskoða)
 arousing
 streetwise
@@ -5236,7 +5236,6 @@ daintily
 depleted
 homebound
 rarify
-Troy
 superposition
 entanglement (endurskoða)
 quantum entanglement
@@ -5246,7 +5245,6 @@ airheaded
 de-energize
 de-energise
 radome
-gradometer
 AWOL
 privilege (endurskoða)
 airframe
@@ -5258,7 +5256,6 @@ host (endurskoða)
 emcee
 boniface
 discriminator
-creatively
 dominated
 pluton
 penetrated
@@ -5303,7 +5300,6 @@ musgrave
 blower
 jackfruit
 inimicable
-bastardly
 loaded
 localize (endurskoða)
 habilitate
@@ -5326,7 +5322,6 @@ gestate
 baccy
 doss
 vaulted
-trackable
 brio
 aqua
 chitter
@@ -5336,7 +5331,6 @@ honky-tonk
 silkiness
 stinker
 ratter
-low-class
 bumpy
 wheeler-dealer
 clannishness
@@ -7062,12 +7056,12 @@ unknowing
 transduce
 decreed
 violated
-sleuthing
 docket (endurskoða)
 frameup
 frame-up
 setup (endurskoða)
 illocution
+illocutionary
 coyly
 cursing
 dazzlement
@@ -7075,7 +7069,6 @@ bedazzlement
 apostleship
 mythopoetic
 seized
-garters
 quandary (endurskoða)
 psychophysical
 perceptually
@@ -7086,3 +7079,15 @@ reinstated
 cropping
 dombra
 peer review
+released
+browsing
+morphed
+cooing
+hyperfocus
+Cyclades
+beatified
+superimposed
+reflectively
+shared
+bromeliad
+Trojan (endurskoða)

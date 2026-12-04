@@ -7185,7 +7185,7 @@ invariability n. óbreytileiki; stöðugleiki
 axolotl n. tálknamandra (e.k. salamandra)
 paterfamilias n. fjölskyldufaðir, faðir fjölskyldunnar, ættfaðir (úr latínu)
 prof n. prófessor, kennari; stytt. á %[professor]%
-Old Nick n. fjandinn, kölski, djöfullinn
+Old Nick n. kölski, djöfullinn, fjandinn
 premorbid l. forsýkis-
 cribhouse n. vændishús, hóruhús, pútnahús
 bamboozled l. gabbaður, prettaður
@@ -13369,3 +13369,14 @@ lip gloss n. varagljái, varagloss
 pertly ao. á framhleypinn hátt; hortuglega
 ref n. óforml. stytt. á %[referee]%; stytt. á %[reference]% eða %[refer]%
 ump n. óforml. stytt. á %[umpire]%
+garters nft. sokkabönd
+sleuthing n. það að rekja slóð; rannsóknarvinna (lögreglumanns)
+low-class l. lágstéttar-; lággæða-
+trackable l. rekjanlegur
+bastardly l. óskilgetinn, fæddur utan hjónabands; skítlegur, einskis virði, gagnslaus (óforml.)
+creatively ao. á skapandi hátt, á skapandi máta
+gradiometer n. stigulmælir
+Troy n. Trója, Trójuborg, Ilíon (borg í Vestur-Asíu til forna)
+westside l. vestan við, vestan megin við; n. vesturbær, vesturhluti
+abysmally ao. hræðilega, hörmulega
+case sensitive l. stafnæmur
