@@ -2728,7 +2728,6 @@ factoid
 adelphic
 imprinting
 heterozygotic
-whereto
 unrewarding
 rewarding
 intriguing
@@ -2766,7 +2765,6 @@ bitchy
 extractor
 extraocular
 plonker
-educatee
 unpick
 inlaid
 focalize
@@ -2782,7 +2780,6 @@ prep
 glenohumeral
 frogmarch
 frogmarched
-armoire
 bretelle
 derrick
 figuratively
@@ -2839,10 +2836,8 @@ pression
 charred
 tasselled
 dispassionately
-overheard
 providentially
 halfpence
-throttled
 indignantly
 unthought
 compter
@@ -2893,7 +2888,6 @@ payola
 bumbling
 ashcan
 scruples
-badass
 epithelial
 unreservedly
 competently
@@ -2921,7 +2915,6 @@ conflicted
 undeterred
 Procrustean
 outpocketing
-vernix
 performative
 performativity
 fundus
@@ -2956,7 +2949,6 @@ integrator
 infograph
 douche
 douchebag
-cervix
 jumpy
 blurred
 halftime
@@ -3862,6 +3854,7 @@ engorged
 gonna
 enchilada
 bioreactor
+bikeshed
 bikeshedding
 Beatle
 incestuously
@@ -3894,7 +3887,6 @@ logged
 apocrisiary
 apocrisiarius
 permitted
-Argentine
 transhumanism
 transhumanist
 longtermism
@@ -7091,3 +7083,6 @@ roundworm
 endotracheal
 crofting
 sleazebag
+dinkum
+chonky
+dogfooding
