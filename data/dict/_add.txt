@@ -1267,9 +1267,9 @@ unconfirmed l. óstaðfestur
 percent n. prósent, hundraðshluti
 inkjet n. bleksprautun; l. bleksprautu- ([an ~ printer])
 cholesterol n. kólesteról
-freeware n. ókeypis hugbúnaður
-spyware n. njósnahugbúnaður
-malware n. illkynja hugbúnaður
+freeware n. ókeypis hugbúnaður, ókeypis forrit
+spyware n. njósnahugbúnaður, njósnaforrit
+malware n. illkynja hugbúnaður, illkynja forrit
 shareware n. deilihugbúnaður
 adware n. hugbúnaður með auglýsingum, óværubúnaður
 acne n. unglingabólur, graftarbólur
@@ -9324,7 +9324,7 @@ snorkeling n. sú iðja að kafa með öndunarpípu
 traphouse n. fíkniefnagreni, dópbæli
 ellipsoid n. sporvala, sporbaugsflötur; l. sporbaugóttur
 parallelogram n. samsíðungur
-magnetite n. seguljárnsteinn
+magnetite n. seguljárnsteinn, magnetít
 hematite n. blóðsteinn
 galena n. blýglans
 sphalerite n. sinkblendi
@@ -10986,8 +10986,8 @@ strongbox n. peningaskápur, öryggishólf
 pairing n. pörun (sjá %[pair]%)
 butthole n. sjá %[asshole]%
 zippo n. ekkert ([he did ~ to ameliorate the situation]); kveikjari (vörutegund)
-exsanguination n. blóðtap, blóðmissir, blæðing
-stats n. tölfræði (stytt. á %[statistics]%)
+exsanguination n. blóðtap, blóðmissir, blæðing; blóðtaka
+stats nft. tölfræði (stytt. á %[statistics]%)
 ecumenism n. samkirkjuhreyfing, samkirkjustefna, samstarf kristilegra trúarhreyfinga
 tristate l. þriggja ríkja
 okra n. okra (jurt)
@@ -13410,8 +13410,19 @@ whereto ao. til hvers; í hvaða skyni
 unilluminating l. óupplýsandi
 unedifying l. óuppbyggilegur
 electron beam n. rafeindageisli
-infract s. brjóta (lög), rjúfa
-infractible l. brjótanlegur, rjúfanlegur
-#-genic vsk. -myndandi, -valdandi (t.d. %[anthropogenic]%, %[psychogenic]%, o.s.frv.)
+infract s. brjóta (lög); rjúfa
+infractible l. brjótanlegur; rjúfanlegur
 Chasidism n. sjá %[Hasidism]%
 ridiculously ao. hlægilega, fáránlega
+liparite n. líparít, ljósgrýti, ríólít
+rhyolite n. ríólít, líparít, ljósgrýti
+olivinic l. ólívíns- (sjá %[olivine]%)
+candidacy n. framboð (til embættis)
+manubrium n. skaft
+Habsburg n. Habsborgaraættin (evrópsk aðalsætt); Habsborgari ([he's a ~])
+categorized l. flokkaður
+breakage n. brotnun; skemmdir (vegna brotnunar), brotatjón
+sleazebag n. skítmenni, fúlmenni, óþverri, ógeðfelld manneskja (óforml.)
+roundworm n. þráðormur
+spycraft n. starfsaðferðir njósnara
+#-genic vsk. -myndandi, -valdandi (t.d. %[anthropogenic]%, %[psychogenic]%, o.s.frv.)

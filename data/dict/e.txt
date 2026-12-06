@@ -1291,8 +1291,8 @@ expurgatory l. hreinsandi
 expurge s. hreinsa
 exquisite l. frábær, ágætur; ákafur (um sorg, verk, gleði); næmur (um skilvitin); n. spjátrungur
 exquisiteness n. frábærleiki, ágæti
-exsanguine l. blóðlaus
-exsanguineous l. blóðlaus
+exsanguine l. sjá %[exsanguinous]%
+exsanguineous l. sjá %[exsanguinous]%
 exsanguinous l. blóðlaus
 exsanguinity n. blóðleysi
 exscind s. skera e-ð burt
