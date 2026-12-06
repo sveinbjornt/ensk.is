@@ -1478,7 +1478,7 @@ counter- fsk. mót-, gegn-, andspænis, gagnstæður (sjá t.d. %[counteract]%, 
 intra- fsk. innan, innra-, innbyrðis, innvortis (sjá t.d. %[intravenous]%, %[intranet]%)
 quasi- fsk. hálf-, hálfgerður, hálfpartinn, næstum, hér um bil, eins konar; [a ~religious concept] hálfpartinn trúarlegt hugtak
 neuro- fsk. tauga- (sjá t.d. %[neurochemical]%, %[neurodegeneration]%, %[neurologist]%)
-hyper- fsk. yfir-, of- (sjá t.d. %[hypercritical]%, %[hyperventilation]%)
+hyper- fsk. yfir-, -ofur, -of (sjá t.d. %[hypercritical]%, %[hyperventilation]%)
 contra- fsk. á móti, gegn (sjá t.d. %[contradict]%, %[contravene]%)
 preter- fsk. handan, meira en (sjá t.d. %[preternatural]%, %[preterhuman]%)
 praeter- fsk. handan, meira en (sjá %[preter-]%)
@@ -13279,7 +13279,6 @@ self-centred l. sjálfhverfur, sjálfselskur, upptekinn af sjálfum sér
 self-centered l. sjá %[self-centred]%
 cussed l. sjá %[cursed]% (óforml.)
 decatholicize s. snúa frá kaþólskri trú
-#-genic vsk. -myndandi, -valdandi (t.d. %[anthropogenic]%, %[psychogenic]%, o.s.frv.)
 vocalisation n. sjá %[vocalization]%
 antecedently ao. áður
 meteorologic l. sjá %[meteorological]%
@@ -13355,7 +13354,7 @@ tear gas n. táragas
 encrypted l. dulkóðaður, dulritaður
 supported l. studdur
 Edwardian l. frá tímum Játvarðs 7. Bretlandskonungs (1901-1910)
-Tagalog n. tagalog (opinbert mál á Filippseyjum)
+Tagalog n. tagalog (mál á Filippseyjum)
 fixate s. einblína (á [on]); festa
 fixated l. upptekinn (af [on]), sem einblínir (á [on]); festur
 reachable l. sem hægt er að ná til; ínáanlegur; sem hægt er að hafa samband við
@@ -13364,7 +13363,8 @@ Berber n. Berberi; l. berberskur
 blindfolded l. með bundið fyrir augun; í blindni
 behaviorism n. sjá %[behaviourism]%
 Nonconformist n. sjá %[nonconformist]%
-assistant professor n. dósent
+associate professor n. dósent
+assistant professor n. lektor
 lip gloss n. varagljái, varagloss
 pertly ao. á framhleypinn hátt; hortuglega
 ref n. óforml. stytt. á %[referee]%; stytt. á %[reference]% eða %[refer]%
@@ -13389,8 +13389,9 @@ solitudinarian n. einsetumaður, einverumaður
 quartzite n. kvarsít, kvarssandsteinn
 deferral n. frestun
 Hasidic l. hassídískur (um gyðinga)
+Hasidism n. hassídismi (tegund af gyðingatrú)
 glowering l. reiðilegur, með augun hvesst
-mystifying l. óljóst, dularfullt; villandi
+mystifying l. óljós, dularfullur; villandi
 thyroidectomy n. skjaldnám
 Rubicon n. Rúbikon (fljót á landamærum Ítalíu og Gallíu Kisalpínu á tímum Rómaveldis til forna); [cross the ~] taka afdrifaríka ákvörðun sem ekki verður aftur snúið frá, brenna brýrnar sér að baki
 bedsheet n. lak (á rúmi)
@@ -13406,3 +13407,11 @@ Sinophobia n. ótti við eða fordómar gagnvart Kínverjum
 armoire n. stór skápur, stór fataskápur
 educatee n. námsmaður, sá sem nýtur menntunar
 whereto ao. til hvers; í hvaða skyni
+unilluminating l. óupplýsandi
+unedifying l. óuppbyggilegur
+electron beam n. rafeindageisli
+infract s. brjóta (lög), rjúfa
+infractible l. brjótanlegur, rjúfanlegur
+#-genic vsk. -myndandi, -valdandi (t.d. %[anthropogenic]%, %[psychogenic]%, o.s.frv.)
+Chasidism n. sjá %[Hasidism]%
+ridiculously ao. hlægilega, fáránlega
