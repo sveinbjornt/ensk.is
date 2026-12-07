@@ -1075,7 +1075,7 @@ memorabilia nft. minjagripir, minnisgripir, minningagripir, hlutir sem minna eig
 fluorine n. flúor (frumefnið F, 9 í lotukerfinu)
 sulfur n. brennisteinn (frumefnið S, 16 í lotukerfinu, sjá einnig %[sulphur]%)
 potassium n. kalíum (frumefnið K, 19 í lotukerfinu)
-uranium n. úran (frumefnið U, 92 í lotukerfinu)
+uranium n. úran, úraníum (frumefnið U, 92 í lotukerfinu)
 vanadium n. vanadín, vanadíum (frumefnið V, 23 í lotukerfinu)
 boron n. bór (frumefnið B, 5 í lotukerfinu)
 Buddhism n. búddismi (austurlensk trúarbrögð)
@@ -8157,7 +8157,7 @@ disheartened l. niðurdreginn, vondaufur, búinn að missa kjarkinn
 disheartening l. niðurdrepandi, sem dregur úr kjarki
 martini n. martíní (kokteill, blandaður áfengur drykkur)
 social justice n. félagslegt réttlæti
-URL n. netslóð, vefslóð (stytt. á %[uniform resource locator]%)
+URL n. veffang, vefslóð, netslóð (stytt. á %[uniform resource locator]%)
 sportswoman n. íþróttakona
 athletics nft. íþróttir; frjálsar íþróttir
 energise s. sjá %[energize]%
@@ -13426,3 +13426,20 @@ sleazebag n. skítmenni, fúlmenni, óþverri, ógeðfelld manneskja (óforml.)
 roundworm n. þráðormur
 spycraft n. starfsaðferðir njósnara
 #-genic vsk. -myndandi, -valdandi (t.d. %[anthropogenic]%, %[psychogenic]%, o.s.frv.)
+lungfish n. lungnafiskur
+credenza n. bakkaborð; hornskápur
+ekename n. viðurnefni, uppnefni, gælunafn (forn., sjá %[nickname]%)
+URI n. veffang (stytt. á [uniform resource identifier])
+bestirred l. hreyfður, settur á hreyfingu
+beatified l. gerður alsæll; blessaður (af páfanum í Róm)
+Cyclades n. Cyclades-eyjaklasinn (í Eyjahafi)
+trilemma n. þriggja kosta val
+macronutrient n. nauðsynlegt næringarefni
+Dravidian n. dravídamál (indversk tungumál)
+homebody n. heimakær maður, innipúki, heimasetumaður
+whiner n. vælukjói, kvartari, kveinari
+Locrian l. lókrískur tónstigi
+Lydian l. lýdískur tónstigi
+Mixolydian l. mixólýdískur tónstigi
+humanizing l. mennskandi (sjá %[humanize]%)
+porphyritic l. dílóttur (um berg)
