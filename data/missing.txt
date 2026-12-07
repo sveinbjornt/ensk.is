@@ -7098,3 +7098,5 @@ diode
 vernissage
 piqued
 denoted
+projective
+Gallican
