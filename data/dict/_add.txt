@@ -9784,7 +9784,7 @@ parlousness n. hætta, háski
 cleaver n. kjötöxi
 eggbeater n. eggjaþeytari
 whirlybird n. þyrla (óforml.)
-dark mode n. rökkurhamur, myrkrahamur (í tölvuviðmóti)
+dark mode n. myrkrahamur, rökkurhamur (í tölvuviðmóti)
 tarmacadam n. slitlag úr grjótmöl
 macadam n. grjótmöl
 surreptitiously ao. laumulega; leynilega
@@ -13429,17 +13429,18 @@ spycraft n. starfsaðferðir njósnara
 lungfish n. lungnafiskur
 credenza n. bakkaborð; hornskápur
 ekename n. viðurnefni, uppnefni, gælunafn (forn., sjá %[nickname]%)
-URI n. veffang (stytt. á [uniform resource identifier])
+URI n. veffang (sks. á [uniform resource identifier])
 bestirred l. hreyfður, settur á hreyfingu
 beatified l. gerður alsæll; blessaður (af páfanum í Róm)
 Cyclades n. Cyclades-eyjaklasinn (í Eyjahafi)
 trilemma n. þriggja kosta val
 macronutrient n. nauðsynlegt næringarefni
-Dravidian n. dravídamál (indversk tungumál)
+Dravidian l. dravídískur; n. dravídamál (suðurindversk tungumál)
 homebody n. heimakær maður, innipúki, heimasetumaður
 whiner n. vælukjói, kvartari, kveinari
-Locrian l. lókrískur tónstigi
-Lydian l. lýdískur tónstigi
-Mixolydian l. mixólýdískur tónstigi
+Locrian l. lókrískur; n. lókrískur tónstigi
+Lydian l. lýdískur, frá Lýdíu til forna; n. lýdískur tónstigi
+Mixolydian l. mixólýdískur; n. mixólýdískur tónstigi
 humanizing l. mennskandi (sjá %[humanize]%)
 porphyritic l. dílóttur (um berg)
+whiney l. sjá %[whiny]%
