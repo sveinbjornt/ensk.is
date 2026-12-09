@@ -12709,6 +12709,7 @@ domestic violence n. heimilisofbeldi
 expansionistic l. útþenslustefnu-
 Malthusian l. er viðkemur kenningum Thomas Malthus um fjölgun mannfólks
 sporadical l. sjá %[sporadic]%
+skullduggery n. sjá %[skulduggery]%
 skulduggery n. leynimakk, ráðabrugg, svikráð, prettir, fláræði
 underpinnings nft. stoðir, undirstöður
 dodgeball n. brennibolti
@@ -12919,9 +12920,9 @@ damaged l. skemmdur, skaddaður, skaðaður; meiddur
 insidiousness n. undirferli, sviksemi, slægð, andstyggileg bragðvísi
 illegitimate child n. óskilgetið barn
 outlawed l. sendur í útlegð, gerður útlægur; bannaður
-misclassify s. flokka rangt
-misclassified l. rangt flokkaður
-misclassification n. rangflokkun
+misclassify s. flokka rangt, rangflokka
+misclassified l. rangt flokkaður, flokkaður á rangan máta
+misclassification n. rangflokkun, flokkunarvilla
 loupe n. lítið og öflugt stækkunargler
 Fury n. refsinorn (í grískri goðafræði)
 savoy n. blöðrukál, savojkál ([~ cabbage])
@@ -13433,10 +13434,10 @@ URI n. veffang (sks. á [uniform resource identifier])
 bestirred l. hreyfður, settur á hreyfingu
 beatified l. gerður alsæll; blessaður (af páfanum í Róm)
 Cyclades n. Cyclades-eyjaklasinn (í Eyjahafi)
-trilemma n. þriggja kosta val
+trilemma n. þriggja kosta val, erfitt val milli þriggja kosta
 macronutrient n. nauðsynlegt næringarefni
 Dravidian l. dravídískur; n. dravídamál (suðurindversk tungumál)
-homebody n. heimakær maður, innipúki, heimasetumaður
+homebody n. heimakær maður, heimasetumaður, innipúki
 whiner n. vælukjói, kvartari, kveinari
 Locrian l. lókrískur; n. lókrískur tónstigi
 Lydian l. lýdískur, frá Lýdíu til forna; n. lýdískur tónstigi
@@ -13444,5 +13445,14 @@ Mixolydian l. mixólýdískur; n. mixólýdískur tónstigi
 humanizing l. mennskandi (sjá %[humanize]%)
 porphyritic l. dílóttur (um berg)
 whiney l. sjá %[whiny]%
-galliot n. léttiskúta
+galliot n. sjá %[galiot]%
 galiot n. léttiskúta
+diode n. díóða
+ensuite l. tengdur, meðfylgjandi; [with an ~ bathroom] með eigið baðherbergi
+tenaciously ao. seiglega; af fastheldni, á fastheldinn máta
+vernissage n. einkasýning á listmunum; opnunardagur listmunasýningar
+tackiness n. hallæri, púkalegheit (sjá %[tacky]%)
+morphed l. umbreyttur
+hyperfocus n. ofureinbeiting, feiknaeinbeiting
+arbitrary power n. gerræðisvald; duttlungavald, duttlungasamt vald; duttlungasöm valdbeiting
+code injection n. aðskotakóði, aðskotinn kóði
