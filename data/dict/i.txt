@@ -1234,9 +1234,9 @@ interlineary l. skrifaður (prentaður) milli línanna
 interlineation n. innskot (prent eða skrift) á milli lína
 interlink s. hlekkja saman
 interlock s. læsa saman; höggvast í
-interlocution n. samtal
-interlocutor n. viðræðumaður
-interlocutory l. samtalslegur
+interlocution n. samtal, viðræða
+interlocutor n. viðmælandi, viðræðumaður
+interlocutory l. samtals-, viðræðu-
 interlope s. smeygja sér inn; reka óleyfilega verslun
 interloper n. smyglari
 interlude n. millispil; millileikur (í leikriti); millibil; hlé

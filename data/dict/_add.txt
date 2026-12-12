@@ -8399,8 +8399,8 @@ capital city n. höfuðborg(in)
 upper-case l. í hástöfum, með stórum stöfum
 wizardly l. galdrakarla- (sjá %[wizard]%); undraverður
 magic trick n. töfrabragð, galdrabragð
-whoremaster n. melludólgur; frillulífsmaður
-whoremonger n. melludólgur; frillulífsmaður
+whoremaster n. melludólgur; frillulífsmaður (forn.)
+whoremonger n. melludólgur; frillulífsmaður (forn.)
 frenetic l. ofsafullur, ofsafenginn
 brainsick l. veikur á geði, andlega veikur
 Bronze Age n. bronsöld (á eftir nýsteinöld en á undan járnöld)
@@ -13467,3 +13467,14 @@ cadastral l. jarðaskrár-, fasteignaskrár-
 Thanksgiving Day n. þakkargjörðardagur (hátíðardagur í Bandaríkjunum og Kanada)
 sabre-toothed l. sverðtenntur
 saber-toothed l. sjá %[sabre-toothed]%
+interspersed l. stráð á víð og dreif
+fairground n. skemmtisvæði; sýningarsvæði
+straightjacket n. sjá %[straitjacket]%
+sharp-toothed l. með beittar tennur
+Gallican l. sjá %[Gallic]%
+notionally ao. á ímyndaðan hátt, fræðilega, hugmyndarlega
+seacraft n. sjófært skip; siglingakunnátta, siglingafærni, siglingafræði
+eviscerated l. kviðristur, kviðskorinn
+cremains nft. líkbrennsluaska
+dependably ao. áreiðanlega, ábyggilega
+undependably ao. óáreiðanlega, óábyggilega
