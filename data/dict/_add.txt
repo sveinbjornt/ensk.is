@@ -1581,7 +1581,7 @@ spliff n. jóna, kannabisvindlingur (óforml.)
 doobie n. jóna, kannabisvindlingur (óforml.)
 narcolepsy n. drómasýki
 narcoleptic l. drómasjúkur; n. drómasjúkur einstaklingur, drómasjúklingur
-autism n. einhverfa, sjálfhverfa (þroskaröskun)
+autism n. einhverfa, einhverfni (þroskaröskun)
 autism spectrum n. einhverfuróf
 autistic l. einhverfur, sjálfhverfur
 narcissism n. sjálfsást, sjálfsdýrkun, narsissismi
@@ -4444,7 +4444,7 @@ polyandrous l. fjölveris- (sjá %[polyandry]%)
 intergenerational l. milli kynslóða, millikynslóða-
 Neanderthal n. Neanderdalsmaður (útdauð manntegund); l. Neanderdalsmanna-
 valence n. gildi eða gildistala (frumefnis)
-valency n. gildi eða gildistala (frumefnis)
+valency n. sjá %[valence]%
 IQ n. greindarvísitala (sks. á [intelligence quotient])
 cybercrime n. netglæpir
 fellatio n. tott, reðursog, munnmök
@@ -4453,7 +4453,7 @@ feminization n. kvengerving; kvenvæðing
 Russification n. rússavæðing
 Caucasus n. Kákasusfjöll; [in the ~] í Kákasusfjöllum
 Muscovite n. Moskvubúi, Moskvumaður; l. frá Moskvu, Moskvu-
-Finno-Ugric l. finnsk-úgrískur; n. finn-úgríska (tungumálaætt)
+Finno-Ugric l. finnsk-úgrískur (af finnsk-úgrískri tungumálaætt); n. finn-úgríska (tungumálaætt)
 abortionist n. fóstureyðir, e-r sem framkvæmir fóstureyðingar
 biomolecular l. lífsameinda-
 archaeologically ao. fornleifafræðilega
@@ -13455,7 +13455,7 @@ tackiness n. hallæri, púkalegheit (sjá %[tacky]%)
 morphed l. umbreyttur
 hyperfocus n. ofureinbeiting, feiknaeinbeiting
 arbitrary power n. gerræðisvald; duttlungavald, duttlungasamt vald; duttlungasöm valdbeiting
-code injection n. aðskotakóði, aðskotinn kóði
+code injection n. aðskotakóði, aðskotinn kóði; innspýting kóða
 ta uh. takk! (breskt, óforml.)
 cocksman n. kyntröll, graðfoli, flagari
 buck-toothed l. skögultenntur
@@ -13467,7 +13467,7 @@ cadastral l. jarðaskrár-, fasteignaskrár-
 Thanksgiving Day n. þakkargjörðardagur (hátíðardagur í Bandaríkjunum og Kanada)
 sabre-toothed l. sverðtenntur
 saber-toothed l. sjá %[sabre-toothed]%
-interspersed l. stráð á víð og dreif
+interspersed l. stráður á víð og dreif
 fairground n. skemmtisvæði; sýningarsvæði
 straightjacket n. sjá %[straitjacket]%
 sharp-toothed l. með beittar tennur
@@ -13478,3 +13478,16 @@ eviscerated l. kviðristur, kviðskorinn
 cremains nft. líkbrennsluaska
 dependably ao. áreiðanlega, ábyggilega
 undependably ao. óáreiðanlega, óábyggilega
+reich n. ríki (úr þýsku); [The Third Reich] Þriðja ríkið (stjórn nasista í Þýskalandi 1933-1945)
+heehaw n. hrossahlátur; s. hlæja hrossahlátri
+hee-haw n. sjá %[heehaw]%
+egghead n. gáfumenni, séní, (gáfaður) sérfræðingur (óforml., sjá einnig %[boffin]%)
+autist n. einhverf manneskja, einhverfur maður
+betrothed l. trúlofaður
+MHz n. sjá %[megahertz]% (sks.)
+GHz n. sjá %[gigahertz]% (sks.)
+megahertz n. milljón herts (skammstafað MHz, sjá %[hertz]%)
+gigahertz n. þúsund milljón herts (skammstafað GHz, sjá %[hertz]%)
+undependable l. óáreiðanlegur
+allocated l. úthlutaður
+dismissed l. vísað burt, vísað á brott, látinn fara

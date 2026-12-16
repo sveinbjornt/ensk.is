@@ -32,24 +32,24 @@ valance n. forhengi, rúmtjald; kögur
 valanced l. kögraður
 vale n. dalur ([~ of tears])
 valediction n. skilnaðarkveðja
-valedictory l. kveðju-, skilnaðar-; n. kveðjuræða
+valedictory l. kveðju-, skilnaðar-; n. kveðjuræða ([~ speech])
 valentine n. ástarbréf (ritað á Valentínusardegi, 14. febrúar)
 valet n. þjónn (tigins manns), herbergisþjónn
-valetudinarian l. óhraustur; n. heilsulinur maður
+valetudinarian n. sjá %[valetudinary]%
 valetudinary l. óhraustur; n. heilsulinur maður
-valiancy n. hreysti, hugprýði
-valiant l. hraustur, hugaður
-valiantly ao. hreystilega
+valiancy n. hreysti, hugprýði, hugrekki
+valiant l. hraustur, hugaður, hugrakkur
+valiantly ao. hreystilega, á hugrakkan máta, af hugrekki
 valid l. gildur
 validate s. staðfesta; [~ someone's feelings or experience] viðurkenna tilfinningar eða upplifun e-s
-validation n. löggilding; viðurkenning
+validation n. viðurkenning; staðfesting; löggilding
 validity n. gildi
-valise n. (leður)taska, ferðataska
+valise n. taska, leðurtaska, ferðataska
 valley n. dalur
 valorous l. hughraustur, hugrakkur, frækinn
 valour n. hughreysti, hugrekki, frækni
 valuable l. verðmætur, dýrmætur, fémætur; mikilsverður, gagnlegur
-valuables nft. fémætir munir, dýrgripir
+valuables nft. verðmætir munir, fémætir munir, dýrgripir
 valuation n. virðing, mat; verðlag
 valuator n. matsmaður
 value n. gildi; verð; verðmæti; andvirði; [of great (little, no) ~] mikils (lítils, einskis) virði; [set much ~ on (upon)] meta mikils; s. meta ([~d it at four pounds]); virða mikils
@@ -488,8 +488,8 @@ vulnerability n. særanleiki, veikleiki; varnarleysi; viðkvæmni
 vulnerable l. særanlegur ([Achilles was ~ in his heel]); viðkvæmur
 vulnerary l. sem græðir sár
 vulpicide n. refabani
-vulpine l. sem lýtur að refum, refs-; refslegur, eins og refur; slægur, slóttugur (sem refur)
-vulture n. gammur, hrægammur
+vulpine l. sem lýtur að refum, refs-, refa-; refslegur, eins og refur; slægur, slóttugur (sem refur)
+vulture n. hrægammur, gammur
 vulturine l. líkur gammi; rángjarn
-vulturous l. líkur gammi; rángjarn
+vulturous l. sjá %[vulturine]%
 vying l. keppandi; sbr. %[vie]%

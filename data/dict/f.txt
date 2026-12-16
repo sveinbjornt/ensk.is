@@ -395,7 +395,7 @@ fife n. hljóðpípa; s. blása á hljóðpípu
 fifer n. pípublásari
 fifteen l. fimmtán; n. talan fimmtán (15)
 fifteenth l. fimmtándi
-fifth n. fimmtungur, fimmti partur; l. fimmti
+fifth l. fimmti; n. fimmtungur, fimmtungshlutur, fimmti partur ([one ~ of])
 fifthly ao. í fimmta lagi
 fiftieth l. fimmtugasti
 fifty l. fimmtíu; nft. [the fifties] árin milli 50 og 60 ([in the fifties])
