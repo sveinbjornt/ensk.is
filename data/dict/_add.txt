@@ -13490,4 +13490,17 @@ megahertz n. milljón herts (skammstafað MHz, sjá %[hertz]%)
 gigahertz n. þúsund milljón herts (skammstafað GHz, sjá %[hertz]%)
 undependable l. óáreiðanlegur
 allocated l. úthlutaður
-dismissed l. vísað burt, vísað á brott, látinn fara
+dismissed l. vísað burt, vísað á brott, látinn fara; rekinn (úr starfi), sagt upp
+inconsiderateness n. sjá %[inconsideration]%
+considerateness n. tillitssemi, nærgætni, umhugsun
+Third Reich n. Þriðja ríkið (stjórn nasista í Þýskalandi 1933-1945)
+shitcan s. reka (úr starfi), segja upp (óforml. slangur); yfirgefa, gefast upp á, losa sig við
+shitcanned l. rekinn (úr starfi) ([he got ~ for negligence]) (óforml. slangur); yfirgefinn
+endpoint n. endapunktur; endastöð
+onstage l. á sviðinu (í leikhúsi)
+offstage l. utan sviðsins (í leikhúsi)
+scientificity n. það að vera vísindalegur (sjá %[scientific]%)
+bioweapon n. sýklavopn (stytt. á %[biological weapon]%)
+biological weapon n. sýklavopn
+biochem n. lífefnafræði (stytt. á %[biochemistry]%)
+annoyingly ao. á pirrandi máta, á ergjandi hátt

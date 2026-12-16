@@ -794,7 +794,6 @@ revelatory
 recruiter
 atomization
 systematization
-scientificity
 organicist
 referent
 otherness
@@ -808,9 +807,6 @@ redevelopment
 intake
 recitative
 intentionalist
-endpoint
-onstage
-offstage
 factual
 animalization
 paralogical
@@ -820,6 +816,7 @@ brutalization
 definiteness
 exhaustiveness
 mismatch
+mismatched
 ritualization
 derealization
 bridgehead
@@ -3926,7 +3923,6 @@ remover
 unreasoning
 Vaudevillian
 accomplished (endurskoða)
-mismatched
 livingroom
 antidisestablishmentarianism
 cruise missile
@@ -7106,3 +7102,15 @@ flocculation
 undetermined
 cyanobacteria
 iritis
+darkie
+unthoughtful
+unthoughtfulness
+odeon
+ebauche
+boonies
+doohickey
+duffel
+duffle
+duffel bag
+antifragility
+biochar
