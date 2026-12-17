@@ -3082,7 +3082,7 @@ seaway n. sjóleið
 lifespan n. líftími, lífaldur, æviskeið
 unsentimental l. ótilfinninganæmur, ótilfinningasamur, óviðkvæmur
 milieu n. umhverfi
-prosthesis n. gervilimur
+prosthesis n. gervilimur; ísetning gervilims
 prosthetic n. gervilimur; l. gervilims- ([~ clinic, leg])
 orthosis n. stoðtæki
 conquistador n. (spænskur) landvinningamaður (í Nýja heiminum)
@@ -13505,3 +13505,14 @@ biochem n. lífefnafræði (stytt. á %[biochemistry]%)
 annoyingly ao. á pirrandi máta, á ergjandi hátt
 lol uh. mikill hlátur! hlæjandi upphátt! (óforml. stytt. á [laughing out loud] í netslangri)
 #-genic vsk. -myndandi, -valdandi (t.d. %[anthropogenic]%, %[psychogenic]%, o.s.frv.)
+rhesus monkey n. resusapi
+gamelan n. indónesísk ásláttarhljóðfærasveit
+hellishly ao. helvíti, djöfullega, andskoti ([~ difficult])
+unformed l. ómótaður
+futureless l. án framtíðar, framtíðarlaus
+multifactorial l. fjölþættur
+leukotomy n. sjá %[lobotomy]%
+rationally ao. skynsamlega, skynsemislega
+irrationally ao. óskynsamlega
+ignorable l. sem unnt er að hunsa
+unignorable l. sem ekki er hægt að hunsa
