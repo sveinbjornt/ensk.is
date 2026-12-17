@@ -878,10 +878,10 @@ reputation n. orðstír, mannorð, álit; [know one by ~] af orðspori, af afspu
 repute s. álíta, telja; [be ~d] vera talinn ([is ~d the best doctor]); [well (ill) ~d] sem gott (illt) orð fer af; [his ~d father] faðir hans, sem er talinn að vera; n. orðrómur, orðstír; mannorð; [she is in bad ~] hún hefur illt orð á sér
 reputedly ao. eftir almannarómi, almenningsáliti
 request n. beiðni, bón, bæn; eftirspurn; [make ~ for] biðja um; [at one's ~] eftir beiðni e-s; [by ~] eftir beiðni; s. biðja, beiðast
-requiem n. sálumessa; sálumessulög; friður, ró
+requiem n. sálumessa; sálumessulög; friður, (hinsta) ró
 requiescence n. hvíld, friður, ró
 require s. heimta, krefjast; biðja ([~ one, of one, to]); þurfa, þarfnast ([it does not ~ a palace to be happy])
-requirement n. heimting, krafa; þörf
+requirement n. krafa, heimting; þörf
 requisite l. þarfur, nauðsynlegur; n. nauðsyn; ómissandi hlutur
 requisition n. krafa; skrifleg áskorun ([a ~ for a public meeting]); [put in ~] krefjast; [is under/in ~] (sem) er verið að nota; s. heimta (taka) til notkunar (í hernaði); [~ like for like] gjalda líku líkt
 requital n. endurgjald, laun (fyrir [of])
@@ -891,13 +891,13 @@ rescission n. afnám; ónýting
 rescissory l. ógildingar-
 rescript n. úrskurður
 rescue s. frelsa; bjarga; n. frelsun, björgun, hjálp ([come to one's ~])
-rescuer n. björgunarmaður
-research n. rannsókn; eftirleit ([for, after]); s. rannsaka
+rescuer n. björgunarmaður, bjargvættur
+research n. rannsókn, rannsóknir; eftirleit ([for, after]); s. rannsaka
 researcher n. rannsóknamaður, rannsakandi, rannsakari
-reseat s. setja aftur; setja aftur sæti (setu) í; [~ oneself] setjast aftur
-resemblance n. líking
+reseat s. setja aftur; setja aftur í sæti; [~ oneself] setjast aftur
+resemblance n. líking, svipur, svipmót; [it bears a ~ to] það líkist
 resemblant l. líkur, svipaður
-resemble s. vera líkur, líkjast; líkja (e-m) saman (við [to])
+resemble s. vera líkur, líkjast; líkja (e-m) saman (við [to]) (forn.)
 resent s. taka (e-u) illa, styggjast af; reiðast
 resentful l. firtinn; gremjufullur
 resentment n. reiði, gremja

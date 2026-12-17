@@ -13404,7 +13404,7 @@ vernix n. fósturfarði ([~ caseosa])
 badass n. hörkutól, harðjaxl, töffari
 throttled l. kyrktur, kæfður
 overheard l. yfirheyrður
-Sinophobia n. ótti við eða fordómar gagnvart Kínverjum
+Sinophobia n. Kínverjahatur, ótti við eða fordómar gagnvart Kínverjum
 armoire n. stór skápur, stór fataskápur
 educatee n. námsmaður, sá sem nýtur menntunar
 whereto ao. til hvers; í hvaða skyni
@@ -13420,13 +13420,12 @@ rhyolite n. ríólít, líparít, ljósgrýti
 olivinic l. ólívíns- (sjá %[olivine]%)
 candidacy n. framboð (til embættis)
 manubrium n. skaft
-Habsburg n. Habsborgaraættin (evrópsk aðalsætt); Habsborgari ([he's a ~])
+Habsburg n. Habsborgaraættin (evrópsk aðalsætt); Habsborgari ([he's a ~ and will want for nothing])
 categorized l. flokkaður
 breakage n. brotnun; skemmdir (vegna brotnunar), brotatjón
-sleazebag n. skítmenni, fúlmenni, óþverri, ógeðfelld manneskja (óforml.)
+sleazebag n. skítmenni, fúlmenni, óþverri, ógeðfelld manneskja, rotinn náungi (óforml.)
 roundworm n. þráðormur
-spycraft n. starfsaðferðir njósnara
-#-genic vsk. -myndandi, -valdandi (t.d. %[anthropogenic]%, %[psychogenic]%, o.s.frv.)
+spycraft n. starfsaðferðir njósnara, vinnubrögð njósnara
 lungfish n. lungnafiskur
 credenza n. bakkaborð; hornskápur
 ekename n. viðurnefni, uppnefni, gælunafn (forn., sjá %[nickname]%)
@@ -13436,7 +13435,7 @@ beatified l. gerður alsæll; blessaður (af páfanum í Róm)
 Cyclades n. Cyclades-eyjaklasinn (í Eyjahafi)
 trilemma n. þriggja kosta val, erfitt val milli þriggja kosta
 macronutrient n. nauðsynlegt næringarefni
-Dravidian l. dravídískur; n. dravídamál (suðurindversk tungumál)
+Dravidian l. dravídískur; n. dravídamál (hópur suðurindverskra tungumála)
 homebody n. heimakær maður, heimasetumaður, innipúki
 whiner n. vælukjói, kvartari, kveinari
 Locrian l. lókrískur; n. lókrískur tónstigi
@@ -13475,7 +13474,7 @@ Gallican l. sjá %[Gallic]%
 notionally ao. á ímyndaðan hátt, fræðilega, hugmyndarlega
 seacraft n. sjófært skip; siglingakunnátta, siglingafærni, siglingafræði
 eviscerated l. kviðristur, kviðskorinn
-cremains nft. líkbrennsluaska
+cremains nft. líkaska, líkbrennsluaska
 dependably ao. áreiðanlega, ábyggilega
 undependably ao. óáreiðanlega, óábyggilega
 reich n. ríki (úr þýsku); [The Third Reich] Þriðja ríkið (stjórn nasista í Þýskalandi 1933-1945)
@@ -13497,10 +13496,12 @@ Third Reich n. Þriðja ríkið (stjórn nasista í Þýskalandi 1933-1945)
 shitcan s. reka (úr starfi), segja upp (óforml. slangur); yfirgefa, gefast upp á, losa sig við
 shitcanned l. rekinn (úr starfi) ([he got ~ for negligence]) (óforml. slangur); yfirgefinn
 endpoint n. endapunktur; endastöð
-onstage l. á sviðinu (í leikhúsi)
-offstage l. utan sviðsins (í leikhúsi)
+onstage l. (uppi) á sviðinu (í leikhúsi)
+offstage l. utan sviðsins, ekki á sviðinu (í leikhúsi)
 scientificity n. það að vera vísindalegur (sjá %[scientific]%)
 bioweapon n. sýklavopn (stytt. á %[biological weapon]%)
 biological weapon n. sýklavopn
 biochem n. lífefnafræði (stytt. á %[biochemistry]%)
 annoyingly ao. á pirrandi máta, á ergjandi hátt
+lol uh. mikill hlátur! hlæjandi upphátt! (óforml. stytt. á [laughing out loud] í netslangri)
+#-genic vsk. -myndandi, -valdandi (t.d. %[anthropogenic]%, %[psychogenic]%, o.s.frv.)

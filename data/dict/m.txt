@@ -6,7 +6,7 @@ macaroon n. möndlukaka
 mace n. kylfa, gaddakylfa; veldissproti; piparúði
 macerate s. bleyta; megra
 maceration n. bleyting; megrun
-machinate s. brugga (vélráð)
+machinate s. brugga vélráð
 machination n. ráðabrugg; undirferli; vélabrögð; refskák (yfirleitt í fleirtölu, sjá %[machinations]%)
 machinator n. bragðarefur, ráðabruggari, undirförull maður
 machine n. vél, maskína; s. smíða, búa til með vél
@@ -297,18 +297,18 @@ market n. markaður, sölutorg; [make a good ~] selja sér til hagsmuna; [come i
 marketable l. útgengilegur, markaðssetjanlegur
 marketplace n. sölutorg
 market price n. markaðsverð, gangverð
-market rate n. markaðsverð, gangverð
+market rate n. sjá %[market price]%
 market town n. kaupstaður
-marksman n. skotmaður
+marksman n. (fær) skytta, skotmaður
 marksmanship n. skotfimi
 marl n. mergill, kalkleir; s. bera mergil á
 marmalade n. marmelaði (aldinsafi soðinn með sykri)
 marmoreal l. úr marmara, marmara-
 marmot n. múrmeldýr
-maroon n. strokuþræll; útileguþræll; dökkrauður litur; s. yfirgefa, skilja eftir á eyðiströnd eða ey; slæpast; l. dökkrauður, dumbrauður
+maroon n. strokuþræll; útileguþræll; dökkrauður litur; s. yfirgefa, skilja eftir á eyðiströnd eða eyju; slæpast; l. dökkrauður, dumbrauður (litur)
 marque n. leyfisbréf til sjóráns ([letter of ~])
 marquee n. stórt tjald; foringjatjald
-marquess n. markgreifi (næstur hertoga að tign)
+marquess n. sjá %[marquis]%
 marquis n. markgreifi (næstur hertoga að tign)
 marquisate n. markgreifadæmi
 marquise n. markgreifafrú; e.k. fingurgull (gimsteinum sett)
@@ -1450,7 +1450,7 @@ musket-range n. skotvídd
 musketry n. byssumenn; skot úr hyssum ([sound of ~])
 muslin n. músselín (smágjör vefnaður)
 mussel n. skelfiskur, kræklingur; krákuskel ([mussel shell])
-Mussulman n. múslími, múhameðstrúarmaður
+Mussulman n. múslími, múhameðstrúarmaður (forn.)
 must s. [I ~] ég verð ([you ~ find it]); ég hlýt ([he ~ be mad]); [I ~ not] ég má ekki; gera myglaðan; mygla (og súrna); mygla; l. súr; n. aldinlögur, mjöður
 musty l. myglaður
 mustache n. efrivararskegg
@@ -1493,15 +1493,16 @@ myrtiform l. líkur myrtu
 myrtle n. myrta (sígræn jurt)
 myself fn. (ég) sjálfur ([I saw it ~]); (sjálfan) mig ([I have hurt ~]); [the third is ~] sá þriðji er ég
 mysterious l. leyndardómsfullur, dularfullur
-mystery n. ráðgáta; leyndardómur, leyndarmál; dulúð; kirkjulegur sjónleikur; [make a ~ of] halda e-u leyndu, fara leynt með e-ð; nft. [mysteries] dultrúarsiðir (hjá Grikkjum)
-mystic n. dultrúarmaður, dulspekingur; l. leyndardómsfullur; dulspekilegur; dulrænn; dularfullur
-mystical l. leyndardómsfullur; dulspekilegur; dulrænn; dularfullur
-mysticism n. dultrú, dulspeki
+mystery n. ráðgáta; leyndardómur; dulúð; kirkjulegur sjónleikur; [make a ~ of] halda e-u leyndu, fara leynt með e-ð; nft. [mysteries] dultrúarsiðir (hjá Grikkjum)
+mysteries nft. ráðgátur; leyndardómar; dultrúarsiðir (hjá Grikkjum til forna)
+mystic n. dulspekingur, dultrúarmaður; l. leyndardómsfullur; dulspekilegur; dulrænn; dularfullur
+mystical l. dulspekilegur; dulrænn; dularfullur; leyndardómsfullur
+mysticism n. dultrú, dulspeki, leyndarspeki
 mystification n. gabb, blekking; gáta
 mystify s. gera e-ð óljóst eða dularfullt; gabba, villa e-m sjónir, leika á e-n
 myth n. goðsögn; mýta; skröksaga
-mythic l. goðsagnalegur, goðsagnakenndur, goðsagna- ([~ creatures, beings])
+mythic l. sjá %[mythical]%
 mythical l. goðsagnalegur, goðsagnakenndur, goðsagna- ([~ creatures, beings])
-mythological l. goðsagnalegur, goðfræðilegur, goðsagna- ([~ creatures, beings])
+mythological l. goðfræðilegur, goðsagnalegur, goðsagnakenndur
 mythologist n. goðsagnafræðingur, goðfræðingur
 mythology n. goðafræði, goðsagnafræði
