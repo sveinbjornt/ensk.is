@@ -419,7 +419,7 @@ decanter n. karafla, borðflaska
 genetics n. erfðafræði, genafræði
 genetic l. erfðafræðilegur, erfðafræði-, erfða-; sem lýtur að tilurð e-s
 genetical l. sjá %[genetic]%
-genic l. sjá %[genetic]%
+genic vsk. -myndandi, -valdandi (t.d. %[anthropogenic]%, %[psychogenic]%, o.s.frv.); l. sjá %[genetic]%
 genetic engineering n. erfðatækni
 crowdfund s. lýðfjármagna, hópfjármagna
 crowdfunding n. lýðfjármögnun, hópfjármögnun
@@ -13504,10 +13504,9 @@ biological weapon n. sýklavopn
 biochem n. lífefnafræði (stytt. á %[biochemistry]%)
 annoyingly ao. á pirrandi máta, á ergjandi hátt
 lol uh. mikill hlátur! hlæjandi upphátt! (óforml. stytt. á [laughing out loud] í netslangri)
-#-genic vsk. -myndandi, -valdandi (t.d. %[anthropogenic]%, %[psychogenic]%, o.s.frv.)
 rhesus monkey n. resusapi
 gamelan n. indónesísk ásláttarhljóðfærasveit
-hellishly ao. helvíti, djöfullega, andskoti ([~ difficult])
+hellishly ao. helvíti, djöfullega, andskoti, hrikalega ([~ difficult])
 unformed l. ómótaður
 futureless l. án framtíðar, framtíðarlaus
 multifactorial l. fjölþættur
@@ -13516,3 +13515,14 @@ rationally ao. skynsamlega, skynsemislega
 irrationally ao. óskynsamlega
 ignorable l. sem unnt er að hunsa
 unignorable l. sem ekki er hægt að hunsa
+cinemagoer n. bíógestur
+yucca n. pálmalilja, júkka
+belowground l. neðanjarðar
+myelin n. mýli, mýelín
+animal kingdom n. dýraríki
+hairsbreadth n. hársbreidd
+Seine n. Signa (á í Norður-Frakklandi)
+Chronos n. Krónos (persónugerving tímans í grískri goðafræði)
+Cronos n. Krónos (goð í grískri goðafræði)
+Kronos n. sjá %[Cronos]%
+Iroquois n. Írókesi (frumbyggi í austurhluta Norður-Ameríku); nft. Írókesar
