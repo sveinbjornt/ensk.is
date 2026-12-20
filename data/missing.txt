@@ -102,7 +102,6 @@ inductive
 concerned
 demonstrated
 underlabourer
-enthusiastically
 compelling
 anti-religious
 antithetical
@@ -111,21 +110,17 @@ sensationalist
 superstitiously
 unprivileged
 purposiveness
-outraged
-underdetermined
 generational (endurskoða)
 spearhead (endurskoða)
 constringe
 counterreaction
 presupposition (endurskoða)
-free trader
 self-identity
 refashion
 self-contradiction
 supra-national
 self-satisfaction
 self-satisfied
-well-run
 self-determination
 anti-rationalist
 unmotivated
@@ -4604,7 +4599,6 @@ mesocarp
 cameo (endurskoða)
 staidly
 categorically
-triggerman
 crap-shooter
 bringer
 put-on
@@ -4612,6 +4606,7 @@ sendup
 traversal
 buyback
 crepitate
+darling (endurskoða)
 crepitation
 crisply
 tectonics (endurskoða)
@@ -4638,11 +4633,10 @@ floatplane
 throbbing
 misaddress
 surd
-reviled
+revile (endurskoða)
 evangelistic
 betting
 distortional (endurskoða)
-birdcall
 corage
 ASCII
 spoofing
@@ -4661,7 +4655,6 @@ devastated
 mammilla
 mammillary
 analyzed
-cantilevered
 annexed
 punter
 anathemise
@@ -4681,6 +4674,7 @@ pleating
 ruckle
 camber
 syncretic
+syncretist
 syncretical
 syncreticism
 syncretistic
@@ -4848,8 +4842,6 @@ paginate (endurskoða)
 rampage (endurskoða)
 draggled
 exudate
-fanny
-toosh
 bunt
 keister
 circumboreal
@@ -4868,7 +4860,6 @@ dreidel
 urge (endurskoða)
 deviled
 delassation
-drunkenly
 squiggly
 drugged
 pudeur
@@ -4887,8 +4878,6 @@ refundable
 munchies
 buoyed
 smurfing
-brightly
-inherited
 transmitted
 contractable
 countermand (endurskoða)

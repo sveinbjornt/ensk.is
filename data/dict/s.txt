@@ -2805,15 +2805,15 @@ sunless l. sólarlaus
 sunlight n. sólarljós
 sunlit l. sem sólin skín á, sólroðinn
 sunny l. sólbjartur; sólar-; sólskins-
-sunrise n. sólarupprás, sólaruppkoma
-sunset n. sólsetur; sólarlag
+sunrise n. sólarupprás, sólaruppkoma, sólarris
+sunset n. sólsetur, sólarsetur; sólarlag
 sunshade n. sólhlíf; sóltjald
 sunshine n. sólskin
 sunshiny l. sólskins-, sólbjartur ([~ day])
-sunstroke n. sólstunga
+sunstroke n. sólstingur, sólstunga
 sunward ao. móti sólu
 sunwards ao. móti sólu
-sunwise ao. sólarsinnis
+sunwise ao. sjá %[clockwise]%
 Sunday n. sunnudagur
 sunder s. skilja í sundur; slíta, höggva af
 sundries nft. ýmislegir munir, ýmislegt
@@ -3023,7 +3023,7 @@ sweeping l. yfirgripsmikill
 sweepings nft. rusl, sorp
 sweet l. sætur; ilmandi; mjúkur, blíður, þýður; innilegur, fagur; ósúr; ósaltur; ferskur, nýr; [to be ~ on] lítast vel á (stúlku); nft. sætindi, sælgæti
 sweet bay n. ilmandi lárviður
-sweetheart n. unnusti; unnusta
+sweetheart n. unnusti; unnusta; elskan, mín kæra (óforml.)
 sweeties nft. sætindi, góðgæti
 sweetish l. ísætur
 sweetmeat n. sætindi, sætmeti

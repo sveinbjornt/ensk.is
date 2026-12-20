@@ -13496,8 +13496,8 @@ Third Reich n. Þriðja ríkið (stjórn nasista í Þýskalandi 1933-1945)
 shitcan s. reka (úr starfi), segja upp (óforml. slangur); yfirgefa, gefast upp á, losa sig við
 shitcanned l. rekinn (úr starfi) ([he got ~ for negligence]) (óforml. slangur); yfirgefinn
 endpoint n. endapunktur; endastöð
-onstage l. (uppi) á sviðinu (í leikhúsi)
-offstage l. utan sviðsins, ekki á sviðinu (í leikhúsi)
+onstage l. (uppi) á sviðinu (í leikhúsi); ao. upp á svið
+offstage l. utan sviðsins, ekki á sviðinu (í leikhúsi); ao. af sviðinu
 scientificity n. það að vera vísindalegur (sjá %[scientific]%)
 bioweapon n. sýklavopn (stytt. á %[biological weapon]%)
 biological weapon n. sýklavopn
@@ -13523,6 +13523,23 @@ animal kingdom n. dýraríki
 hairsbreadth n. hársbreidd
 Seine n. Signa (á í Norður-Frakklandi)
 Chronos n. Krónos (persónugerving tímans í grískri goðafræði)
-Cronos n. Krónos (goð í grískri goðafræði)
+Cronos n. Krónos (goð í grískri goðafræði, faðir Seifs)
 Kronos n. sjá %[Cronos]%
 Iroquois n. Írókesi (frumbyggi í austurhluta Norður-Ameríku); nft. Írókesar
+inherited l. erfður, fenginn í arf
+heels nft. hælar; háir hælar (óforml.)
+cantilevered l. sem hvílir á svifbitum
+birdcall n. fuglahljóð, fuglahljómur, fuglagarl; einkennandi hljóð fugls
+reviled l. smánaður, úthúðaður
+cherie n. elskan, mín kæra (úr frönsku)
+triggerman n. skytta, byssumaður, sá sem tekur í gikkinn; leigumorðingi (í glæpagengi)
+button man n. leigumorðingi (í glæpagengi); glæpon sem er neðarlega í goggunarröðinni
+free trader n. talsmaður frjálsrar verslunar
+well-run l. vel rekinn
+outraged l. misboðið, hneykslaður, reittur til reiði
+underdetermined l. vanákvarðaður, ekki fyllilega ákvarðaður
+enthusiastically ao. ákaflega, af ákafa
+brightly ao. bjartlega, skært ([the sun shone ~])
+drunkenly ao. á drukkinn máta, á ölvaðan hátt
+fanny n. píka (breskt slangur, óforml., dónalegt)
+toosh n. sjá %[tush]%
