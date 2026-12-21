@@ -1815,20 +1815,15 @@ bimetalism
 legacy (endurskoða)
 long-form
 attorney-general
-large-minded
-large-mindedness
 wife-beater
-germinal
 lockkeeper
 unshatterable
-saintliness
 footloose
 unreason
 hauteur
 impressionist
 impressionistic
 hardbitten
-cabalist
 unimportance
 catcall
 ringside
@@ -1841,6 +1836,7 @@ gorger
 strenuously
 worrisome
 toneless
+tonelessly
 rimless
 epaulet
 billiard
@@ -2873,7 +2869,6 @@ depersonalization
 unperson
 deservingness
 greaser
-tonelessly
 rhapsodize (endurskoða)
 payola
 bumbling
@@ -2917,7 +2912,6 @@ payload
 snacking
 minidisk
 minivan
-minibar
 harrowing
 depolarized
 boracium
@@ -2942,7 +2936,6 @@ infograph
 douche
 douchebag
 jumpy
-blurred
 halftime
 suspended
 stalled
@@ -2963,7 +2956,6 @@ sweatshirt
 sweatpants
 cingulate
 fairway
-flashback
 curtly
 illuminist
 zinger
@@ -2981,11 +2973,8 @@ stenhouse
 outdated
 maladaptation
 proofing
-plethysmography
-papyrology
 bristlemouth
 mise-en-scène
-fashionista
 latifundia
 latifundium
 civilisatrice
@@ -3006,17 +2995,13 @@ cryonic
 cryonics
 distributed
 diathesis
-intrigued
 succumbed
 required
 pugnaciously
-stiffly
 shakily
 snicker
 snickering
 rectus
-refreshing
-refreshingly
 deprived
 elicitation
 noncommunicable
@@ -7058,7 +7043,6 @@ joyride
 joyriding
 tooling
 rootkit
-fleetingly
 disconcerted
 disconcertedness
 deferred
@@ -7134,3 +7118,6 @@ granular (endurskoða)
 guardedly
 pejoratively
 punchy
+indifferently
+weasel word
+sublingual

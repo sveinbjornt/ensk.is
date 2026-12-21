@@ -3933,7 +3933,7 @@ hypothyroidism n. skjaldvakabrestur, skjaldvakaskortur, vanvirkni skjaldkirtils
 psychotropic l. geðsækinn, sem hefur áhrif á sálarlíf; n. geðlyf ([~ drugs])
 nanotechnology n. nanótækni, dvergtækni
 nanotech n. nanótækni, dvergtækni (stytt. á %[nanotechnology]%)
-meritocracy n. verðleikaveldi (stjórnarfar eða skipulag þar sem fólk rís til metorða sökum verðleika)
+meritocracy n. verðleikaveldi (stjórnarfar eða skipulag þar sem fólk rís til metorða sökum meintra verðleika)
 meritocratic l. verðleika-, verðleikaveldis- (sjá %[meritocracy]%)
 counterweight n. andvægi, mótvægi
 enforceable l. framfylgjanlegur; þvinganlegur
@@ -13543,3 +13543,24 @@ brightly ao. bjartlega, skært ([the sun shone ~])
 drunkenly ao. á drukkinn máta, á ölvaðan hátt
 fanny n. píka (breskt slangur, óforml., dónalegt)
 toosh n. sjá %[tush]%
+cenobitic l. munka-
+cenobitical l. sjá %[cenobitic]%
+cenobitically ao. munkalega, er varðar munka
+fleetingly ao. skammært, til skamms tíma; á hverfulan hátt, hverfullega
+refreshing l. hressandi, frískandi, upplífgandi; nærandi, svalandi
+refreshingly ao. á hressandi hátt, á upplífgandi máta
+stiffly ao. stirðlega, stíflega, á stífan máta
+intrigued l. forvitinn, áhugasamur, hrifinn; forvitinn eða áhugasamur (sökum [by])
+fashionista n. tískufrömuður, framúrstefnumaður þegar kemur að tísku; tískuhönnuður
+papyrology n. papýrusfræði
+plethysmography n. rúmtaksritun
+flashback n. endurlit, innskot úr fortíð
+blurred l. óskýr, máður
+minibar n. míníbar (lítið safn áfengra drykkja, t.d. á hótelherbergi)
+cabalist n. meðlimur leynisamtaka; svikræðismaður
+saintliness n. heilagleiki; guðhræðsla
+germinal l. upphaflegur, frum-, upprunalegur, uppruna-
+large-minded l. víðsýnn, umburðarlyndur
+large-mindedness n. víðsýni, umburðarlyndi
+broad-mindedness n. víðsýni, umburðarlyndi
+untouched l. ósnertur, ósnortinn
