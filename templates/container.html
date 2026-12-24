@@ -21,6 +21,8 @@
 
   <title>{{ title }}</title>
 
+  <link rel="canonical" href="https://ensk.is{{ request.path|urlencode }}">
+
   <link rel="icon" type="image/png" sizes="16x16" href="/static/img/favicon-16x16.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/static/img/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="64x64" href="/static/img/favicon-64x64.png">
@@ -32,7 +34,7 @@
   <meta property="og:site_name" content="Ensk.is">
   <meta property="og:title" content="{{ title }}">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://ensk.is{{ request.path }}">
+  <meta property="og:url" content="https://ensk.is{{ request.path|urlencode }}">
   <meta property="og:image" content="https://ensk.is/static/img/og4.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -52,7 +54,6 @@
 </head>
 
 <body>
-  <!--googleoff: index-->
   <nav role="navigation">
     <ul class="menu">
       <li>
@@ -104,7 +105,6 @@
       </li>
     </ul>
   </nav>
-  <!--googleon: index-->
 
   <div class="grid-container">
     <div class="grid-x grid-padding-x" style="margin-top: 60px;">
