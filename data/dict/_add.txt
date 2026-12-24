@@ -13565,14 +13565,21 @@ large-minded l. víðsýnn, umburðarlyndur
 large-mindedness n. víðsýni, umburðarlyndi
 broad-mindedness n. víðsýni, umburðarlyndi
 untouched l. ósnertur, ósnortinn
-baud n. baud, bot (bitar á sekúndu)
+baud n. baud, bot (merki á sekúndu, tákn á sekúndu, bitar á sekúndu)
 existing l. sem er (þegar til), tilverandi; núverandi ([the ~ state of affairs])
-spiv n. smáþjófur, smáglæpon (breskt slangur); vel klæddur svikahrappur
+spiv n. smáþjófur, smáglæpon (breskt slangur); snyrtilega klæddur svikahrappur eða svindlari
 laicity n. leikmennska; veraldleiki; það að vera utan kirkjunnar
 morel n. morkill (sveppur)
-morchella n. e.k. sveppategund, morkill
+Morchella n. sjá %[morel]%
 Arpitan n. arpítanska (tungumál)
 deafening l. ærandi (um hávaða)
 Cycladic l. frá Cyclades-eyjaklasanum
-unspoiled l. óskemmdur; ekki úldinn
+unspoiled l. óskemmdur; ósnortinn; ekki úldinn
 unspoilt l. sjá %[unspoiled]%
+Anglicanism n. siðir ensku biskupakirkjunnar (þjóðkirkju Englands); fylgispekt við ensku biskupakirkjuna
+Episcopalianism n. sjá %[Anglicanism]%
+ammoniacal l. sjá %[ammoniac]%
+ammoniate s. blanda með ammoníaki
+ammoniation n. ammoníakblöndun
+ammonification n. ammóníakmyndun
+

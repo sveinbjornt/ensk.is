@@ -879,7 +879,7 @@ amenity n. yndi, fegurð; blíða, blíðmæli
 amerce s. sekta; refsa ([~ one with])
 amercement n. sektun; fésekt
 American l. amerískur, vesturheims-; bandarískur; n. vesturheimsmaður, Ameríkani, Bandaríkjamaður
-Americanism n. orð eða talsháttur í ensku, sem er einkennilegur fyrir Ameríku; meðhald með Ameríku
+Americanism n. orð eða talsháttur í ensku sem er einkennilegur fyrir Ameríku; meðhald með Ameríku
 amethyst n. ametýst, blákvars (fjólublár gimsteinn)
 amethystine l. fjólublár
 amiability n. blíðlyndi; ástúð
@@ -889,12 +889,12 @@ amicability n. vinsemd, bróðerni
 amicable l. vingjarnlegur, vinalegur, vinsamlegur
 amicably ao. vingjarnlega, vinalega, vinsamlega, í vinsemd
 amid fs. innan um; í; á meðal
-amidst fs. innan um; í; á meðal
+amidst fs. sjá %[amid]%
 amidship ao. miðskipa
 amiss ao. ranglega; skakkt, illa; úr lagi; [take ~] misskilja, þykkjast af
 amity n. vinátta
 ammonia n. ammoníak; [liquid ~] salmíakspíritus
-ammoniac l. salmíak
+ammoniac l. salmíak-, ammoníak-
 ammunition n. skotfæri, herbúnaður (einkum púður og sprengiefni)
 amnesty n. sakaruppgjöf; gleymska; s. gefa (e-m) upp sakir
 amnion n. líknarbelgur
