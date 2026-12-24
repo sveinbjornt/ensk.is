@@ -230,13 +230,13 @@ baton n. stafur ([marshal's ~]); tónsproti
 batten s. þrífast, fitna; styrkja; n. planki, gólfborð
 batter s. slá, berja; beygla, brengla; skjóta niður (virki)
 battering ram n. múrbrjótur
-battery n. batterí, rafgeymir ([electrical ~]); barsmíðar; skotbyrgi; stórskotaliðsflokkur; atför, frumhlaup
-battle n. orrusta, bardagi; s. berjast
+battery n. rafhlaða, batterí, rafgeymir ([electrical ~]); barsmíðar; skotbyrgi; stórskotaliðsflokkur; atför, frumhlaup
+battle n. orrusta, bardagi; s. berjast ([they ~d over the spoils])
 battle array n. fylking
 battlefield n. vígvöllur
-battlement n. brjóstvirki með skörðum
+battlement n. brjóstvirki með skörðum (kastalavirki)
 battleship n. orustuskip
-bauble n. glingur
+bauble n. glingur, glys
 bavin n. hrísbindi
 bawbee n. skildingur
 bawd n. skækja
@@ -1023,7 +1023,7 @@ breakneck l. hættulegur, áhættusamur
 breakup n. upplausn
 breakwater n. brimbrjótur, hafnargarður
 breakfast n. morgunverður, morgunmatur; s. borða morgunmat (eða morgunverð)
-bream s. brenna (skip) að utan (til að hreinsa það)
+bream s. brenna (skip) að utan (til að hreinsa það); n. leirslabbi (fiskur)
 breast n. brjóst; bringa; [make a clean ~ of] játa e-ð; s. snúa brjóstinu á móti; ganga á móti
 breastbone n. bringubein
 breath n. andi; andardráttur; andartak; angan; [~ of air] vindblær, andvari; [hold one's ~] halda niðri í sér andanum; [draw ~] draga andann; [take ~] kasta mæðinni; [in the same ~] í sömu andránni; [out of ~] móður, lafmóður
