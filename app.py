@@ -97,6 +97,7 @@ class AddCustomHeaderMiddleware(BaseHTTPMiddleware):
         "style-src": [
             "'self'",
             "'unsafe-inline'",
+            "https://cdn.jsdelivr.net",
         ],
         "img-src": ["'self'", "data:"],
         "font-src": ["'self'"],

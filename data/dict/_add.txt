@@ -1054,7 +1054,7 @@ erotica nft. kynæsandi bækur, list eða myndefni
 gram n. gramm (mælieining þyngdar); stæða ([n-gram])
 patriarchy n. feðraveldi, ættfeðrastjórn
 matriarchy n. mæðraveldi, kvennaveldi
-matriarchate n. mæðraveldi, kvennaveldi
+matriarchate n. sjá %[matriarchy]%
 matriarch n. ættmóðir
 matriarchal l. ættmæðra-
 zucchini n. kúrbítur, dvergbítur
@@ -13582,4 +13582,7 @@ ammoniacal l. sjá %[ammoniac]%
 ammoniate s. blanda með ammoníaki
 ammoniation n. ammoníakblöndun
 ammonification n. ammóníakmyndun
-
+kaleidoscopical l. sjá %[kaleidoscopic]%
+taxon n. flokkunareining, deild
+prince royal n. ríkiserfingi (elsti sonur ríkjandi konungs)
+materfamilias n. ættmóðir, móðir fjölskyldunnar (úr latínu)

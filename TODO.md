@@ -1,6 +1,5 @@
 # TODO list for ensk.is
 
-* [ ] Fuzzy suggestions, matches ("Did you mean X, Y or Z?")
 * [ ] Use parallel corpora for finding parallel example usage in text
 * [ ] Do lookup of English word cats for each entry (e.g. via WordNet or Webster) and see if there is the appropriate correspondence
 * [ ] Write more tests, extend verify.py
@@ -15,6 +14,5 @@
 * [ ] Add gender for Icelandic noun definitions via BinPackage?
 * [ ] Fix "fs. & ao." issue
 * [ ] Map word forms to headwords (e.g., "running" -> "run", "better" -> "good", etc.)
-* [ ] Add viðskeyti cat (vsk.) e.g. -genic
 * [ ] Advanced search
 * [ ] Expand ~ headword abbreviation before inserting into DB

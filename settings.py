@@ -51,6 +51,7 @@ class PROJECT(StrEnum):
     VERSION = "1.0"
     LICENSE = "CC0 (Public Domain)"
     EDITOR = "Sveinbjörn Þórðarson"
+    EDITOR_ASCII = "Sveinbjorn Thordarson"
     EMAIL = "sveinbjorn@sveinbjorn.org"
     BASE_URL = "https://ensk.is"
     BASE_DATA_FILENAME = "ensk.is"
