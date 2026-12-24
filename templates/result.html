@@ -56,6 +56,11 @@
             niðurstöður
             fundust fyrir <strong>„{{ q }}“</strong></em>.
     </p>
+    {% if suggestions %}
+    <p><strong>Áttirðu við: </strong>
+        {% for s in suggestions %}<a href="/item/{{ s|urlencode }}">{{ s }}</a>{{ ", " if not loop.last }}{% endfor %}
+    </p>
+    {% endif %}
     {% endif %}
     {% endif %}
 </div>

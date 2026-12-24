@@ -34,6 +34,7 @@ from .core import (
     cache_response,
     cached_results,
     clamp_search_limit,
+    fuzzy_suggestions,
     capitalized_entries,
     duplicate_entries,
     format_item_html,
@@ -104,8 +105,13 @@ async def search(
     lim = clamp_search_limit(limit)
 
     title = PROJECT.NAME
+    suggestions: tuple[str, ...] = ()
     if q:
         results, exact, has_more = cached_results(q, exact_match=False, limit=lim)
+
+        # Offer "did you mean" suggestions when nothing at all was found
+        if not results:
+            suggestions = fuzzy_suggestions(q)
 
         # If a search word might be missing, log it to a file but
         # only if it is a single word and not a known missing word
@@ -130,6 +136,7 @@ async def search(
             "exact": exact,
             "limit": lim,
             "has_more": has_more,
+            "suggestions": suggestions,
         },
     )
 

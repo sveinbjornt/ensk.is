@@ -14,6 +14,8 @@ from cachetools import LRUCache
 from cachetools.keys import hashkey
 from fastapi.responses import JSONResponse as FastAPIJSONResponse
 from fastapi.templating import Jinja2Templates
+from rapidfuzz import process
+from rapidfuzz.distance import DamerauLevenshtein
 from starlette.background import BackgroundTasks
 from starlette.requests import Request
 from starlette.responses import Response
@@ -393,3 +395,20 @@ def cached_results(
 def _cached_results(q: str, exact_match: bool, limit: int) -> tuple[list, bool, bool]:
     """Memoized backend for cached_results(); assumes an already-clamped limit."""
     return _results(q, exact_match, limit)
+
+
+FUZZY_LIMIT = 5  # Max number of "did you mean" suggestions
+FUZZY_CUTOFF = 0.7  # Min normalized similarity for a suggestion to be shown
+
+
+@lru_cache(maxsize=SEARCH_CACHE_SIZE)
+def fuzzy_suggestions(q: str) -> tuple[str, ...]:
+    """Return headwords similar to a query that yielded no results."""
+    matches = process.extract(
+        q,
+        all_words,
+        scorer=DamerauLevenshtein.normalized_similarity,
+        limit=FUZZY_LIMIT,
+        score_cutoff=FUZZY_CUTOFF,
+    )
+    return tuple(m[0] for m in matches)
