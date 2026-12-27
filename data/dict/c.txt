@@ -2044,16 +2044,16 @@ conversance n. kunnugleiki ([~ with])
 conversancy n. kunnugleiki ([~ with])
 conversant l. kunnugur (e-u [with]); vel að sér, leikinn (í [in])
 conversation n. samtal, viðræða
-conversational l. samtalslegur; ræðinn, skemmtilegur
-conversationalist n. (góður) viðræðumaður
-converse s. tala (saman); n. samtal; samvist; l. gagnstæður, öfugur
+conversational l. samræðu-, samtals-, samtalslegur; ræðinn, skemmtilegur (í samræðum)
+conversationalist n. (góður) viðræðumaður, (góður) samræðumaður
+converse s. tala (saman), ræða (saman); n. samtal; samvist; l. gagnstæður, öfugur
 conversely ao. öfugt
 conversion n. skipting; breyting (í e-ð annað); snúningur (til betri trúar); afturhvarf
 convert s. snúa (e-m til betri trúar eða afturhvarfs); breyta (í [into]); n. trúskiptingur
-convertible l. breytanlegur ([water is ~ into ice]); sem er sömu merkingar ([~ terms]); notanlegur (til e-s [to]); bifreið þar sem efri hluti er fjarlægjanlegur
+convertible l. breytanlegur, umbreytanlegur ([water is ~ into ice]); sem er sömu merkingar ([~ terms]); notanlegur (til e-s [to]); blæjubíll, bifreið þar sem efri hluti er fjarlægjanlegur
 convex l. ávalur, kúptur
 convexity n. bungumyndun; bunga; kúpni
-convey s. flytja, færa; veita ([~ water])
+convey s. flytja, færa; veita ([~ water]); koma (e-u) áleiðis
 conveyance n. flutningur; flutningstæki (vagn, bátur, skip); afsal, afsalsbréf
 conveyancer n. afsalsbréfasemjari
 convict s. gera sannan að sök, sanna á eða sakfella e-n ([~ one of treason]); n. refsifangi; l. sannur að sök, sekur
@@ -2068,7 +2068,7 @@ convolute l. samanvafinn; n. vafningur
 convolution n. samanundning
 convolve s. vinda; snúast
 convolvulus n. jurtarheiti, e.k. vafningsjurt
-convoy s. fylgja (til varnar); n. fylgd, hlífarfylgd; kaupskipafloti með varnarskipum; vista- eða hergagnalest á landi með varnarliði
+convoy n. fylgd, hlífarfylgd; kaupskipafloti með varnarskipum; vista- eða hergagnalest á landi með varnarliði; s. fylgja (til varnar)
 convulse s. skaka, hrista
 convulsion n. vöðvateygjur, krampi; bylting; umbrot; [~s of laughter] óstjórnlegur hlátur
 convulsive l. krampa-; ofsalegur ([~ and perilous reform])
