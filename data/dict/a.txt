@@ -473,18 +473,18 @@ advice n. ráð ([to give ~, to act on ~]); ráðgjöf ([you pay for my advice])
 adviser n. ráðgjafi
 advisor n. ráðgjafi
 advice boat n. njósnaskip
-advisable l. ráðþægur; ráðlegur
+advisable l. ráðlegur; ráðþægur
 advise s. láta vita; ráða; ráðgast (við e-n [with])
 advised l. íhugaður
 advisedly ao. af ásettu ráði
 advisory l. ráðgefandi
 advocacy n. vörn, málfærsla, málflutningur
-advocate n. málfærslumaður; talsmaður, málflutningsmaður; s. verja, mæla fram með
+advocate n. málfærslumaður; talsmaður, málflutningsmaður; s. verja, mæla með
 advocateship n. málfærslumannsembætti; málsvörn
 advowson n. veitingarréttur til kirkjulegs embættis
 adze n. skaröxi
 aegis n. hlífiskjöldur
-aerial l. loftlegur; hár; loft-
+aerial l. loft-; loftlegur; hár
 aerial navigation n. loftsiglingar
 aerie n. arnarhreiður
 aery n. arnarhreiður
@@ -496,7 +496,7 @@ aeroplane n. flugvél
 aerostat n. loftfar
 aeruginous l. eirgrænn
 aerugo n. eirgræna, eirryð
-aesthetic l. fagurfræðilegur; smekkvís
+aesthetic l. fagurfræðilegur; smekkvís; fagur
 aesthetics nft. fagurfræði, listafræði
 aestival l. sumarlegur
 aestivation n. sumardá

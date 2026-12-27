@@ -7263,7 +7263,7 @@ aspirator n. sogdæla, sogtæki, útsogsdæla
 coven n. nornasamkunda, samkoma (hópur) norna ([a ~ of witches]); systralag norna
 domesticity n. heimilislíf, fjölskyldulíf; heimilisrækni
 burgomastership n. bæjarstjóraembætti, borgarstjóraembætti
-Machiavellian l. undirförull, slóttugur, kænn; í anda ítalska stjórnspekingsins Niccolo Machiavelli (1469–1527)
+Machiavellian l. undirförull, slóttugur, stjórnkænn, kænn; í anda ítalska stjórnspekingsins Niccolo Machiavelli (1469–1527)
 analytic l. greiningar-, greinandi; sundurliðandi, uppleysandi; rökgreiningar- ([~ philosophy])
 analytic philosophy n. rökgreiningarheimspeki
 continental philosophy n. meginlandsheimspeki
@@ -13586,3 +13586,12 @@ kaleidoscopical l. sjá %[kaleidoscopic]%
 taxon n. flokkunareining, deild
 prince royal n. ríkiserfingi (elsti sonur ríkjandi konungs)
 materfamilias n. ættmóðir, móðir fjölskyldunnar (úr latínu)
+Malvinas nft. Falklandseyjar (argentínskt heiti yfir eyjarnar, sjá %[Falkland Islands]%)
+hypotenuse n. langhlið
+tux n. stytt. á %[tuxedo]%
+ciao uh. bless! (úr ítölsku)
+billionth l. milljarðasti
+trillionth l. biljónasti
+yapper n. gjammari
+philtrum n. efrivararrenna
+lighthearted l. sjá %[light-hearted]%

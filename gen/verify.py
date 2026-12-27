@@ -100,6 +100,10 @@ def check_punctuation(line: str, pn: str, ln: int):
         warn("double percentage", pn, ln)
     if ":" in line:
         warn("colon in line", pn, ln)
+    if "( " in line:
+        warn("( space error", pn, ln)
+    if " )" in line:
+        warn(") space error", pn, ln)
     if (
         line.endswith(" ")
         or line.endswith(";")
