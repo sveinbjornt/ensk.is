@@ -405,8 +405,8 @@ emmet n. maur
 emollient l. mýkjandi
 emollition n. mýking
 emolument n. hagnaður, hlunnindi; [obtain honours and ~s] fá fé og frægð
-emotion n. geðshræring; tilfinning ([~ of pleasure or pain])
-emotional l. sem lýtur að geðshræringu; tilfinninganæmur, viðkvæmur
+emotion n. tilfinning; geðshræring
+emotional l. tilfinninga-; sem lýtur að geðshræringu; tilfinninganæmur, viðkvæmur
 emotionalism n. tilfinningasemi, viðkvæmni
 empanel s. skrá, skipa (kviðdómara)
 emperor n. keisari

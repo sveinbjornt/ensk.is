@@ -3079,7 +3079,7 @@ masochistic l. masókískur (sjá %[masochism]%)
 biplane n. gömul gerð af flugvél með tvöföldum vængjum
 monoplane n. flugvél með eitt sett af vængjum
 seaway n. sjóleið
-lifespan n. líftími, lífaldur, æviskeið
+lifespan n. líftími, lífaldur, æviskeið, lífsskeið, lífshlaup
 unsentimental l. ótilfinninganæmur, ótilfinningasamur, óviðkvæmur
 milieu n. umhverfi
 prosthesis n. gervilimur; ísetning gervilims
@@ -3963,7 +3963,7 @@ chiliast n. e-r sem trúir á þúsundáraríki (Krists)
 chiliastic l. þúsundáraríkistrúar-, er varðar trú á þúsundáraríki (Krists)
 homogenization n. jöfnun, jafnblöndun; einsleitni; það ferli að gera e-ð einsleitt
 fluorescence n. flúrljómi, flúrskin, flúrskíma, flúrgeislun
-fluorescent l. flúrljómandi, flúrlýsandi, flúrskímandi; [~ light] flúrljós
+fluorescent l. flúrljómandi, flúrlýsandi, flúrskímandi
 interconnectedness n. innri tengsl, innbyrðis tengsl, samtengsl, millitengsl
 geriatric l. öldrunar-; [~ medicine] öldrunarlækningar
 counterexample n. gagndæmi, mótdæmi
@@ -13642,3 +13642,47 @@ drumroll n. trommusláttur
 prizetaker n. verðlaunahafi
 demystify s. kasta ljósi á, svipa dulunni af
 temp n. afleysingamanneskja, tímabundinn starfsmaður; stytt. á %[temporary]%; stytt. á %[temperature]%
+fluorescent light n. flúrljós
+spawning n. hrygning, got
+spaceman n. geimfari, geimmaður
+backdrop n. baksvið, baktjald; bakgrunnur
+cataclysmic l. umrótar-, stórslysa-, gríðarlega skaðvænn
+concurrency n. samvirkni; samhljóðan
+interconnect s. samtengja, samtengjast, tengjast gagnkvæmt
+interconnected l. samtengdur, gagnkvæmt tengdur
+interconnection n. samtenging, gagnkvæm tengsl
+evil-spirited l. illvígur, meinfýsinn
+humanization n. mennskun, það að gera líkan manni
+abductive l. fráfærslu-, fráleiðslu-
+ostensibly ao. að því er virðist, í orði kveðnu
+irrelevance n. e-ð sem er málinu óviðkomandi, aukaatriði
+headcount n. manntal, fólkstala, talning fólks
+sexuality n. kynhneigð; kynvitund; kynferði
+repo n. stytt. á %[repository]%; stytt. á %[repossession]%
+sinkhole n. pyttur; ræsi; skítabæli (óforml.)
+flaxseed n. hörfræ
+minced l. brytjaður, saxaður
+welterweight n. veltivigt (í t.d. hnefaleikum o.fl.)
+confidently ao. á sjálfsöruggan hátt, á sjálfstraustan máta
+hornbill n. hornfugl, horni
+limescale n. kalksteinslag
+enclosed l. afgirtur, aflokaður; umluktur, umlukinn; umkringdur
+definitional l. skilgreininar-, orðskýringar-
+astounding l. undraverður, ótrúlegur
+astoundingly ao. ótrúlega, á undraverðan hátt
+transparently ao. opinskátt, á gagnsæjan máta
+patriarchate n. yfirbiskuptsumdæmi (í grísku kirkjunni); feðraveldi (sjá %[patriarchy]%)
+sui generis l. sér á báti; sá eini af sinni tegund; sem á sér ekki; einn í sínum flokki
+parasitoid n. dýr sem er sníkill á völdum köflum lífshlaups
+life cycle n. lífshlaup, lífsferill, lífstími
+clobber n. berja, lemja; sigra, rústa (í keppni, óforml.)
+clobbered l. lúbarinn; sigraður, rústaður (í keppni, óforml.)
+reconnoiter s. kanna (legu landsins, í hernaði); njósna
+Teutonism n. sjá %[Germanism]%
+atonal l. sem fylgir ekki tóntegund, án tóntegundar
+atonality n. tóntegundarleysi, á eiginleiki að fylgja ekki tóntegund
+imaginings nft. ímyndanir, hégiljur, hugarburður
+unplayable l. óspilanlegur, óleikanlegur
+royally ao. konunglega
+backwoods nft. óbyggðir; eyðiskógar
+backwoodsman n. maður sem býr í óbyggðum; sveitalubbi; einsetumaður

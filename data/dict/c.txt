@@ -1647,7 +1647,7 @@ concupiscence n. holdleg fýsn, girnd
 concupiscent l. lostafullur
 concur s. koma (vera) samtímis; vinna (styðja) að e-u ([to something, in doing something]); vera sammála e-m, samþykkur e-u ([with]); [all voices ~ring] í einu hljóði
 concurrence n. samrás; samhljóðan ([~ of opinion]); samþykki; samkeppni
-concurrent l. samfarandi; samverkandi; sameiginlegur; samhljóða; n. aukaatvik
+concurrent l. samfarandi; samverkandi; samhljóða; n. aukaatvik
 concurrently ao. jafnhliða; samtímis (e-u [with])
 concuss s. hrista; neyða með hótunum
 concussion n. hristingur, skjálfti; meiðsl (af hristingi)
@@ -1751,7 +1751,7 @@ congeal s. láta frjósa, frysta e-ð; storkna, stirðna, frjósa
 congealed l. frosinn; storkinn
 congelation n. storknun; frost; [point of ~] frostmark
 congenerous l. samkynjaður, sams konar
-congenial l. sama eðlis, náskyldur; skaplíkur ([~ neighbours] samlyndir nágrannar); hæfilegur
+congenial l. sama eðlis, náskyldur; skaplíkur, samlyndur ([~ neighbours] samlyndir nágrannar); hæfilegur
 congeniality n. skyldleiki, skaplíking
 congenital l. meðfæddur; [~ disease] meðfæddur sjúkdómur
 conger n. hafáll

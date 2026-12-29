@@ -28,14 +28,13 @@ funky
 personals
 confrontation (endurskoða)
 confrontational
-repo
+repossession (endurskoða)
 pivot (endurskoða)
 give up
 collectible
 collectibles
 buffer
 browse
-sexuality
 syndication
 syndicated
 unsigned
@@ -76,7 +75,6 @@ mechatronic
 shemale
 cybersex
 cybersquatting
-headcount
 pre-emptive (endurskoða)
 holograph (endurskoða)
 highlight
@@ -86,7 +84,6 @@ invision
 licensing
 mounted
 offence (endurskoða)
-irrelevance
 throttle (endurskoða)
 engram
 infest (endurskoða)
@@ -132,13 +129,11 @@ universalism
 universalist
 contractarian
 rationalistic
-ostensibly
 immediacy
 stop-gap
 pre-empt
 marginalization
 irreconcilability
-abductive
 self-proclaimed
 underdetermination
 elitism
@@ -162,13 +157,11 @@ full-blooded
 completeness
 self-secure
 incendiarism
-humanization
 evocative
 deregionalize
 concreteness
 outcrop
 quietism
-evil-spirited
 dotted
 stuffing
 steamroll
@@ -183,6 +176,7 @@ selective
 selectivity
 full-time
 public-spirited
+incriminate (endurskoða)
 incrimination
 nerve-racked
 identifiable
@@ -194,15 +188,11 @@ functionless
 highbrow
 middlebrow
 magneto
-interconnect
-interconnected
-interconnection
 unchallengeable
 replaceable
 unconquered
 bystander
 peformant
-concurrency
 developer
 schmuck
 acquiree
@@ -228,7 +218,7 @@ baffling
 pinpoint
 groundbreaking
 straightforward
-cataclysmic
+cataclysm (endurskoða)
 reorient
 powerhouse
 strong-arm
@@ -236,7 +226,6 @@ spillage
 extravaganza
 lockdown
 intersectionality
-backdrop
 shakeup
 showman
 showmanship
@@ -248,7 +237,6 @@ scraggly
 infiltrator
 revegetate
 shipload
-spaceman
 nonparticipation
 rapporteur
 reestablish
@@ -1798,8 +1786,6 @@ disenthronement
 laureateship
 unshakeable
 noncognizance
-backwoods
-backwoodsman
 bimetalism
 legacy (endurskoða)
 long-form
@@ -1837,13 +1823,11 @@ retrial
 republicanize
 outrance
 unrealizable
-royally
 interparliamentary
 cupid
 Victorianism
 aplomb
 entente
-unplayable
 premiere
 Bacchic
 conductorship
@@ -1852,15 +1836,10 @@ celebrator
 Symbolist
 Symbolism
 cyclonic
-atonal
-atonality
-imaginings
-Teutonism
 steppingstone
 misborn
 waterskin
 burlap
-reconnoiter
 cave-in
 pastrami
 overexposure
@@ -1890,8 +1869,6 @@ desensitize
 desensitized
 desensitization
 sensitization
-parasitoid
-clobber
 outscore
 droopy
 ultrasocial
@@ -1926,7 +1903,6 @@ restorationist
 vice-consul
 deconstruction
 selectively
-sui generis
 diplomatically
 importantly
 restitutive
@@ -1948,7 +1924,6 @@ launcher
 reallocation
 reinaugurate
 iconostasis
-patriarchate
 Westernize
 bloody-minded
 bloody-mindedness
@@ -1968,15 +1943,12 @@ landholding
 reexamination
 modernizer
 modernized
-transparently
 riveter
 indefiniteness
 unambiguously
 noncompliance
 registrant
 unsympathetic
-astounding
-astoundingly
 monumentalism
 microsociology
 upturn
@@ -2013,7 +1985,6 @@ diagnostically
 gaucherie
 periodicity
 conjunctural
-definitional
 skeletonization
 self-organization
 synergism
@@ -2047,6 +2018,7 @@ quibbling
 monorchism
 marcher
 marketeer
+economism
 economistic
 concretize
 concretized
@@ -2116,7 +2088,6 @@ spandrel
 upskirt
 registered
 stuck
-enclosed
 coaching
 logging
 streaming
@@ -2144,7 +2115,6 @@ visitorship
 baulk
 queef
 epithermal
-limescale
 catty
 pompadour
 git
@@ -2203,7 +2173,6 @@ circumdenudation
 jobsworth
 diacritical
 irreplacable
-hornbill
 groovy
 mentalize
 breathtakingly
@@ -2218,7 +2187,6 @@ starcher
 puncher
 typecast
 typecasting
-confidently
 hijab
 lambast
 lambaste
@@ -2232,7 +2200,6 @@ well-adjusted
 carpogenic
 academize
 academicism
-welterweight
 showboat
 sidelock
 dequeue
@@ -2253,17 +2220,14 @@ chiastic
 poseur
 transdiagnostic
 reassign
-minced
 boof
 deflector
 breadpill
-flaxseed
 canonized
 trip (endurskoða)
 pitch (endurskoða)
 agent provocateur
 rifling
-sinkhole
 whisked
 Rolodex
 refactor
@@ -2274,6 +2238,7 @@ aspermatic
 aestheticism
 rushed
 streetsmart
+streetsmarts
 undead
 shortbread
 pawed
@@ -7126,7 +7091,6 @@ underdress
 underdressed
 stratigraphy
 scripted
-spawning
 roped
 septile
 requested
