@@ -355,21 +355,21 @@ defray s. borga, bera (kostnað [~ expenses])
 defrayal n. kostnaðargreiðsla
 defrayment n. kostnaðargreiðsla
 deft l. fimur, lipur, knálegur
-deftly ao. fimlega, knálega
-deftness n. fimleiki, knáleiki
+deftly ao. fimlega, knálega, lipurlega
+deftness n. fimleiki, knáleiki, lipurð
 defunct l. andaður, látinn; [the ~] hinn andaði, látni
 defy s. bjóða (e-m) til bardaga; mana ([I ~ you to do it]); bjóða byrgin; standast ([the fortress defied their attacks])
 degeneracy n. úrkynjun; afturför; spilling
 degenerate s. úrkynjast, úrættast; l. úrkynjaður, úrkynja, úrættur
 degeneration n. úrkynjun, hnignun; afturför
 degradation n. niðurlæging; afturför; spilling
-degrade s. niðurlægja; svipta e-n embætti eða metorðum; óvirða; úrkynjast, hnigna
+degrade s. niðurlægja; svipta e-n embætti eða metorðum; óvirða; úrkynjast, hnigna. verða verri
 degree n. stig; mælistig; háskólapróf ([he took a good ~]); lærdómsnafnbót ([honorary ~]); flokkur; ættliður; [by (slow) ~s] smám saman, smátt og smátt; [to a high ~] allmjög, stórum
 dehisce s. opnast (um blóm)
 dehiscent l. sem opnast, gapandi
 dehortation n. latning, úrtölur
 dehortative l. letjandi
-dehortatory l. letjandi
+dehortatory l. sjá %[dehortative]%
 deification n. upptaka í guðatölu
 deify s. taka í guðatölu; trúa á, tigna sem guð
 deign s. sýna lítillæti, láta sér sóma (að gera e-ð)
@@ -385,10 +385,10 @@ delectable l. unaðslegur, skemmtilegur
 delectation n. ánægja, skemmtun
 delegacy n. umboð; fulltrúanefnd ([to appoint a ~ of six])
 delegate s. senda (sem umboðsmann); fá e-m umboð í hendur; n. umboðsmaður, fulltrúi
-delegation n. umboð; fulltrúasveit; [by ~] eftir umboði
-delete s. strika út, afmá
+delegation n. endinefnd, sendisveit, fulltrúasveit; umboð; [by ~] eftir umboði
+delete s. strika út; afmá; eyða
 deleterious l. skaðlegur, skaðvænn (lífi eða heilsu)
-deletion n. eyðing; útstrikun ([~ of a letter, word, passage])
+deletion n. eyðing; afmáun; útstrikun ([~ of a letter, word, passage])
 delf n. (hollensk) steinvara (sem líkist postulíni)
 delft n. (hollensk) steinvara (sem líkist postulíni)
 deliberate s. íhuga; skoða huga sinn; ráðgast um; ræða (um [on]); l. vel íhugaður, af ásettu ráði; gætinn, varkár; gætilegur

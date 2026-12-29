@@ -331,8 +331,6 @@ reconstitution
 redirect
 regroup
 crossfire
-resurgent
-resurgence
 triumphalism
 triumphalist
 containment
@@ -340,7 +338,6 @@ fussiness
 victimhood
 distinctiveness
 dysfunctionality
-reformulate
 discretely
 shortfall
 windfall (endurskoða)
@@ -357,7 +354,6 @@ marguerite
 periodize
 periodization
 underfloor
-bathhouse
 programmatic
 exclusivity
 schismatics
@@ -365,14 +361,11 @@ migrant
 misjudgement
 cakewalk
 multi-ethnic
-tribesman
-tribespeople
 credential
 realignment
 totemic
 archetypal
 hairline
-sectarianism
 transcendence
 transporter
 roadmap
@@ -395,7 +388,6 @@ melodramatics
 strategist
 capitulary
 raider
-themselves
 eremitism
 stylite
 template
@@ -424,7 +416,6 @@ vermillion
 expeditionary
 acknowledgement
 scriptorium
-tinkerer
 herbology
 unionization
 ruction
@@ -435,7 +426,6 @@ panzootic
 replicate
 replication (endurskoða)
 replicant
-regrettable
 parisis
 chaperon
 artistry
@@ -444,7 +434,7 @@ vibrant
 vibrantly
 overlordship
 liminal
-mangonel
+tantalize (endurskoða)
 tantalizing
 manoeuvrable
 auspex
@@ -1770,7 +1760,6 @@ differentially
 dorsolateral
 intragroup
 gratefully
-paradisiacal
 tyrannically
 inextricably
 bushfire
@@ -2261,7 +2250,6 @@ transformer
 tracer
 sasquatch
 chiastic
-temp
 poseur
 transdiagnostic
 reassign
@@ -2274,7 +2262,6 @@ canonized
 trip (endurskoða)
 pitch (endurskoða)
 agent provocateur
-demystify
 rifling
 sinkhole
 whisked
@@ -2284,13 +2271,11 @@ refactoring
 Nimrod (endurskoða)
 drenched
 aspermatic
-prizetaker
 aestheticism
 rushed
 streetsmart
 undead
 shortbread
-drumroll
 pawed
 neurotypical
 muted
@@ -2313,9 +2298,6 @@ diegesis
 hooplehead
 polyamorous
 polyamory
-miniscule
-minuscule
-spearmint
 probing
 sagging
 employed
@@ -2348,14 +2330,10 @@ adeptship
 ouija
 operator (endurskoða)
 clever (endurskoða)
-miraculously
-simoon
 kibitz
 blotter
 flèche
 fleche n. sjá %[flèche]%
-tout court
-faux pas
 flypast
 choate
 kefir
@@ -2417,7 +2395,6 @@ underreport
 quib
 overhype
 invasiveness
-sextile
 sideral
 phase (endurskoða)
 psionic
@@ -2434,9 +2411,6 @@ qualia
 intertextual
 structuration
 apatite
-fluoridation
-fluoridize
-uncomplicated
 dialogical
 dialogically
 vuvuzela
@@ -2478,7 +2452,6 @@ sassy
 poppycock
 cephalon
 contributary
-merlon
 multiplicative
 multiplicatively
 appal (endurskoða)
@@ -2492,7 +2465,6 @@ windsurf
 punk
 grindcore
 swing (music)
-conniption
 hootenanny
 phish
 phishing
@@ -2512,7 +2484,7 @@ pastiche
 kiss-off
 sequitur
 metapolitical
-humidor
+enclosure (endurskoða)
 liaise
 shortchange
 shortchanged
@@ -7137,7 +7109,6 @@ sook
 pom
 nibbles
 cavoodle
-inhaler
 paradisical
 nom de plume
 nom de guerre
@@ -7151,3 +7122,13 @@ velcro
 sourced
 admonished
 ballbuster
+underdress
+underdressed
+stratigraphy
+scripted
+spawning
+roped
+septile
+requested
+infuser
+rebuked

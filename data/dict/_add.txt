@@ -1328,7 +1328,7 @@ machete n. sveðja
 epee n. sjá %[épée]%
 siege engine n. umsátursvopn, umsátursvél, umsáturstæki
 siege tower n. umsátursturn
-trebuchet n. valslöngva, steinvarpa (umsátursvopn á miðöldum)
+trebuchet n. valslöngva, grjótvarpa, steinvarpa (umsátursvopn á miðöldum)
 ballista n. ballista (risastór lásbogi sem skýtur spjótum)
 petard n. e.k. sprengja
 kobold n. hrekkjóttur álfur eða púki (í þýskri þjóðtrú)
@@ -5344,7 +5344,7 @@ swimwear n. sundföt
 entropy n. óreiða
 nepo n. stytt. á %[nepotism]% (óforml.)
 webster n. vefari
-faux l. falskur, óekta (úr frönsku)
+faux l. falskur, óekta, gervi- (úr frönsku)
 speakeasy n. ölstofa, knæpa (á bannárunum í Bandaríkjunum)
 escrow n. varsla; vörslureikningur, geymslureikningur
 metacognition n. hugvitund (þekking á eigin hugsun eða vitund)
@@ -13602,3 +13602,43 @@ urinary bladder n. þvagblaðra, hlandblaðra
 conversationally ao. í samræðum
 coney n. sjá %[coney]%
 nondrinker n. bindindismaður, bindindiskona
+geometer n. rúmfræðingur
+lime kiln n. sjá %[limekiln]%
+inhaler n. úðatæki, pústtæki; öndunartæki
+paradisiacal l. paradísar-, líkt og í himnaríki; unaðslegur
+mangonel n. grjótvarpa, steinvarpa (fornt umsátursvopn)
+regrettable l. hörmulegur, eftirsjárverður, sem er miður ([a ~ incident])
+tinkerer n. kákari, dundari
+themselves fn. þeir sjálfir, sjálfa sig
+sectarianism n. sértrúarstefna; trúflokkastefna
+trbal leader n. ættbálkahöfðingi, ættbálkaleiðtogi
+tribesman n. meðlimur ættbálks
+tribespeople n. meðlimir ættbálks
+tribalist n. ættflokkshollur maður
+bathhouse n. baðhús
+reformulate s. umorða, endurorða, setja fram á nýjan máta ([~ an argument])
+resurgent l. endurvaknandi, endurrísandi, að vakna á ný
+resurgence n. endurvakning, endurris
+terrorise s. sjá %[terrorize]%
+castling n. hrókun (í tafli, skák); fóstureyðing; fyrirburður
+ropedancing n. línudans
+humidor n. geymir sem heldur tóbaki röku
+conniption n. kast, reiðikast, hræðslukast
+merlon n. stallur milli skarða á brjóstvirki (kastalavirki)
+sportswriter n. íþróttablaðamaður, íþróttafréttamaður
+sextile n. sjöttungur
+octile n. áttungur
+fluoridation n. flúrblöndun, flúorblöndun
+fluoridize s. flúra (með flúrsalti)
+uncomplicated l. óflókinn, einfaldur
+faux pas n. mistök, skyssa, glappaskot, axarskaft (úr frönsku)
+tout court ao. eins og það leggur sig, hreinlega, einfaldlega
+miraculously ao. (eins og) fyrir kraftaverk, líkt og kraftaverk
+simoon n. sjá %[simoom]%
+spearmint n. hrokkinminta
+miniscule l. sjá %[minuscule]%
+minuscule l. örsmár, agnarsmár, pínulítill
+drumroll n. trommusláttur
+prizetaker n. verðlaunahafi
+demystify s. kasta ljósi á, svipa dulunni af
+temp n. afleysingamanneskja, tímabundinn starfsmaður; stytt. á %[temporary]%; stytt. á %[temperature]%
