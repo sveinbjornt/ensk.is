@@ -6155,14 +6155,14 @@ warhammer n. stríðshamar
 spellcasting n. það að kasta galdri, töfrar, galdrar
 spellcaster n. töframaður, galdramaður, sá sem töfrar eða kastar göldrum
 infotainment n. afþreyingarefni sem upplýsir
-hoagie n. samlokubátur, langloka (slangur)
+hoagie n. samlokubátur, langloka (óforml. slangur)
 lymphocyte n. hvítfruma (hvítt blóðkorn), eitilfruma
 pantsing n. það að girða niður um einhvern (sem hrekkur)
-obliged l. vera í þakkarskuld við e-n, þakklátur
+obliged l. sem stendur í þakkarskuld við e-n, þakklátur
 muesli n. múslí
 annull s. sjá %[annul]%
 annullation n. ógilding (samnings, hjónabands, o.s.frv.)
-annulled l. gerður ógildur (þ.e. samningur, hjónaband, o.s.frv.)
+annulled l. ógiltur, gerður ógildur (t.d. samningur, hjónaband, o.s.frv.)
 speeding n. hraðakstur, ofsaakstur, akstur yfir hámarkshraða
 hyphenated l. (ritaður) með bandstriki
 onboarding n. byrðing (t.d. flugvélar eða báts); grunnþjálfun nýliða (t.d. í fyrirtæki)
@@ -13687,3 +13687,18 @@ unplayable l. óspilanlegur, óleikanlegur
 royally ao. konunglega
 backwoods nft. óbyggðir; eyðiskógar
 backwoodsman n. maður sem býr í óbyggðum; sveitalubbi; einsetumaður
+halide n. halíð (steintegund)
+guesstimation n. (óforml.) mat sem byggir á ágískunum
+tertiary education n. háskólamenntun, menntun á þriðja stigi, þriðja stigs menntun
+djembe n. vesturafrísk tromma
+Altaic n. altaíska, altaísk tungumál
+technophobe n. tæknifælin manneskja, manneskja sem óttast tækni
+technophobia n. tæknifælni, ótti við tækni
+ante- fsk. for-, fyrir-, á undan (sjá t.d. %[antebellum]%, %[antediluvian]%)
+Holy Writ n. heilög ritning
+academe n. fræðasamfélagið, fræðaheimurinn; líf fræðimannsins; háskóli, akademía
+self-censor s. ritskoða sjálfan sig, ritskoða eigin tjáningu
+self-censorship n. sjálfsritskoðun
+goo n. leðja, slím, klístur
+chorizo n. spænsk kryddpylsa
+condensed l. þéttur, þjappaður; styttur (um texta, ræðu eða því um líkt)

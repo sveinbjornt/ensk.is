@@ -2813,3 +2813,6 @@ evil-spirited
 definitional
 parasitoid
 Teutonism
+guesstimation
+self-censor
+technophobia
