@@ -388,7 +388,6 @@ wartime
 cachet
 farmable
 unfarmable
-ethos
 glamorize
 glamourize
 thematic
@@ -398,13 +397,8 @@ ritualistic
 reintroduction
 springboard
 breakaway
-entrepôt
 longtime
 vermillion
-expeditionary
-acknowledgement
-scriptorium
-herbology
 unionization
 ruction
 hatchback
@@ -431,7 +425,6 @@ deconstruct
 crackdown
 sidearm
 epochal
-sketchiness
 graven
 supremacist
 ghoulish
@@ -447,7 +440,6 @@ manipulative
 overdrive
 interdependent
 downside
-pushback
 operable
 inoperable
 headset
@@ -456,7 +448,6 @@ shill
 tranche
 tranched
 trendy
-blurry
 receivership
 redeemed
 unredeemable
@@ -471,17 +462,9 @@ formica
 conveyor
 boondoggle
 boondogglery
-slammer
-payout
-somnolescent
-boardroom
-heist
 scalper
 static
 antistatic
-shambolic
-modus operandi
-diner
 thermoform
 decant
 stonewall
@@ -7093,3 +7076,6 @@ sitting duck
 lateralism
 unbloody
 recounter
+on-key
+zambo
+sambo

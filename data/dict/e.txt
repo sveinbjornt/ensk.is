@@ -672,7 +672,7 @@ entreatingly ao. bænarlega ([look ~])
 entreaty n. (innileg) bæn
 entrench s. grafa síki utan um; víggirða með skotgryfjum; [~ upon] sýna yfirgang, ganga á ([~ upon the rights of the nobles]); sjá %[intrench]%
 entrenchment n. víggirðing (með varnarsíkjum)
-entrepot n. vörugeymslustaður; verslunarmiðstöð
+entrepot n. vöruhús, vörugeymsluhús, vörugeymsla, vörugeymslustaður; verslunarmiðstöð
 entrust s. trúa fyrir (e-u [with]), fela (e-m e-ð) á hendur
 entry n. innganga, innkoma; hátíðleg innför; innrás; inngangur (dyr, hlið, mynni); innfærsla (í bók, [make an ~ of]); póstur (í reikningi); skýrsla, sem gefin er í tollbúð um vörur í skipi ([bill of ~]); [book-keeping by double ~] tvöfalt bókhald
 entwine s. flétta; vefja utan um ([about/round]); faðma
@@ -831,7 +831,7 @@ erroneousness n. skekkja, villa
 error n. villa; yfirsjón, ávirðing ([to commit an ~]); [to be in ~] skjátlast; [~ in calculation] reikningsvilla; [~ in writing, clerical ~] ritvilla, skrifvilla
 erubescence n. roði
 eructation n. rop, ropi, ropar; það að ropa; eldgos
-erudite l. fróður; sem ber vott um lærdóm
+erudite l. fróður; lærður, menntaður; sem ber vott um lærdóm
 erudition n. fróðleikur, lærdómur, umfangsmikil þekking
 erupt s. koma upp (um tennur); gjósa
 eruption n. eldsuppkoma; gos; útrás (vopnaðra manna); útbrot (á hörundi)

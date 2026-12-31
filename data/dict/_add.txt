@@ -12742,7 +12742,7 @@ gawp s. góna, glápa (óforml. breskt slangur)
 mindlessness n. hugsunarleysi, það að vera án hugsunar eða vitsmuna
 abbreviated l. styttur; skammstafaður
 animistic l. andatrúar-, sálnatrúar-
-eruditeness n. fróðskapur
+eruditeness n. sjá %[erudition]%
 logomania n. málæði
 listlessness n. deyfð, sljóleiki, afskiptaleysi
 frenulum n. haft
@@ -13725,5 +13725,27 @@ odeon n. leikhús; hljómleikahús; forngrískt eða rómverskt leikhús
 concert hall n. hljómleikahús, tónleikahús, tónleikahöll
 darkie n. þeldökkur maður (niðrandi, óforml.)
 iritis n. litubólga, lithimnubólga
-counted l. talinn
+counted l. talinn (sjá %[count]%)
 recounted l. sagður (að nýju); endurtalinn, talinn upp á nýtt
+echt l. ekta, sannur (úr miðháþýsku)
+erubescent l. rjóður; roðnaður
+shambolic l. óreiðukenndur, ruglingslegur, glundroðakenndur
+modus operandi n. vinnubrögð, starfshættir (úr latínu)
+diner n. matsölustaður, matstaður, veitingastaður; matargestur
+heist n. rán, þjófnaður; s. ræna, stela
+somnolescent l. syfjaður, þreyttur
+somnolescence n. þreyta, slen
+boardroom n. stjórnarherbergi, fundarherbergi (stjórnar), nefndarherbergi
+slammer n. fangelsi, tukthús, steinninn (óforml. slangur)
+payout n. útborgun
+blurry l. óskýr, ógreinilegur
+pushback n. mótspyrna, mótþrói, bakslag (óforml.)
+sketchiness n. vafasemi
+expeditionary l. leiðangurs-
+acknowledgement n. sjá %[acknowledgment]%
+scriptorium n. ritstofa (í klaustri)
+herbology n. jurtafræði, grasafræði
+herbologist n. jurtafræðingur, grasafræðingur
+herbological l. jurtafræðilegur, grasafræðilegur
+entrepôt n. sjá %[entrepot]%
+ethos n. grunngildi; grunnmarkmið; hugmyndafræði; andi
