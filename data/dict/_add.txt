@@ -3248,7 +3248,7 @@ physique n. vaxtarlag, holdafar, líkamsbygging
 ratfish n. geirnyt, hámús
 tarasque n. e.k. evrópskur dreki, goðsagnavera
 patio n. verönd
-Hegelian l. hegelskur, sem tengist kenningum þýska heimspekingsins G. W. F. Hegel; n. fylgismaður kenninga Hegels
+Hegelian l. hegelskur, sem tengist kenningum þýska heimspekingsins G. W. F. Hegel (1770–1831); n. fylgismaður kenninga Hegels
 historically ao. sögulega
 moneylender n. (okur)lánari, lánardrottinn
 deforestation n. skógeyðing, skógareyðing, eyðing skóga
@@ -11624,7 +11624,7 @@ Impressionism n. impressjónismi (stefna í málaralist)
 woodworker n. trésmiður
 puzzlement n. undrun
 acridness n. sjá %[acridity]%
-herder n. hirðir (dýra)
+herder n. hirðir, hjarðmaður (dýra)
 theorizer n. kenningasmiður
 brainwave n. heilabylgja; hugdetta, góð hugmynd (óforml.)
 bothersome l. truflandi, ónáðandi, vesens-
@@ -13749,3 +13749,17 @@ herbologist n. jurtafræðingur, grasafræðingur
 herbological l. jurtafræðilegur, grasafræðilegur
 entrepôt n. sjá %[entrepot]%
 ethos n. grunngildi; grunnmarkmið; hugmyndafræði; andi
+heatherbleater n. sjá %[heather-bleat]%
+goatherder n. sjá %[goatherd]%
+sheepherding n. fjársmölun, smölun fjár
+plonk s. hlamma, skella; n. hlamm, skellur; lélegt vín (óforml.)
+exsanguinate s. tappa blóði (af)
+astrobiology n. geimlíffræði, stjörnulíffræði
+astrobiologist n. geimlíffræðingur, stjörnulíffræðingur
+astrobiological l. geimlíffræðilegur, stjörnulíffræðilegur
+dogwood n. hornviður; skrauthyrnir (planta)
+warriorship n. bardagamennska, stríðsmennska; hermennska
+warriorhood n. sjá %[warriorship]%
+soldiership n. hermennska
+soldierlike l. sjá %[soldierly]%
+Martial l. er varðar rómverska stríðsguðinn Mars; frá (reikistjörnunni) Mars
