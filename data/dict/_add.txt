@@ -6941,7 +6941,7 @@ mascara n. maskari
 admin n. stytt. á %[administrator]% eða %[administration]%; kerfisstjóri; stjórnsýsla, kerfisvinna ([~ duties])
 bureaucratize s. innleiða skrifræði
 bureaucratization n. innleiðing skrifræðis
-septum n. skilrúm, skilveggur
+septum n. skilrúm, skilveggur, skiptarveggur
 speckled l. flekkóttur
 branchless l. kvistlaus, greinarlaus
 thalassic l. sjó-, haf-
@@ -13702,3 +13702,28 @@ self-censorship n. sjálfsritskoðun
 goo n. leðja, slím, klístur
 chorizo n. spænsk kryddpylsa
 condensed l. þéttur, þjappaður; styttur (um texta, ræðu eða því um líkt)
+Cracow n. Kraká (borg í Póllandi)
+Medina n. Medína (heilög borg í trúarbrögðum múslíma)
+pepper spray n. piparúði
+rebuked l. ávítaður
+admonished l. áminntur; varaður við
+stratigraphy n. jarðlagafræði; jarðlagaskipan
+stratigrapher n. jarðlagafræðingur
+stratigraphic l. jarðlagafræðilegur, jarðlaga-
+velcro n. riflás
+nom de plume n. skáldanafn, pennanafn
+paradisial l. sjá %[paradisical]%
+paradisical l. sjá %[paradisical]%
+overexplain s. útskýra í óhóflega miklum smáatriðum, ofútskýra
+South Georgia n. Suður-Georgía (eyja í Suður-Atlantshafi); suðurhluti Georgíufylkis í Bandaríkjunum; suðurhluti (landsins) Georgíu
+septal l. skilrúms-, skilveggs-
+septile l. sjá %[septal]%
+Catharism n. katarismi (sértrúarstefna á miðöldum)
+overexert n. ofreyna, reyna of mikið (á sig)
+overexertion n. ofreynsla
+odeon n. leikhús; hljómleikahús; forngrískt eða rómverskt leikhús
+concert hall n. hljómleikahús, tónleikahús, tónleikahöll
+darkie n. þeldökkur maður (niðrandi, óforml.)
+iritis n. litubólga, lithimnubólga
+counted l. talinn
+recounted l. sagður (að nýju); endurtalinn, talinn upp á nýtt
