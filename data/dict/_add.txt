@@ -4031,7 +4031,7 @@ charisma n. persónutöfrar, þokki, sjarmi
 charismatic l. heillandi, sjarmerandi, töfrandi, gæddur persónutöfrum
 tired-looking l. þreytulegur í ásýnd
 lifestyle n. lífsstíll, líferni, lífsháttur
-guesstimate s. (óforml.) meta eða áætla byggt á ágiskunum einum saman (sjá %[guess]% og %[estimate]%); n. mat byggt á ágiskunum
+guesstimate s. meta eða áætla byggt á ágiskunum einum saman (óforml., sjá %[guess]% og %[estimate]%); n. mat byggt á ágiskunum
 self-sufficiency n. sjálfsnægt, nægjusemi; sjálfsþurftarbúskapur
 retronym n. afturvirkt orð eða nafn
 acronym n. skammnefni, skammstöfunarorð, skammyrði, upphafsstafanafn
@@ -13687,11 +13687,11 @@ unplayable l. óspilanlegur, óleikanlegur
 royally ao. konunglega
 backwoods nft. óbyggðir; eyðiskógar
 backwoodsman n. maður sem býr í óbyggðum; sveitalubbi; einsetumaður
-halide n. halíð (steintegund)
-guesstimation n. (óforml.) mat sem byggir á ágískunum
+halide n. halíð (efnasamband); halíð (steintegund)
+guesstimation n. mat sem byggir á ágískunum (óforml.)
 tertiary education n. háskólamenntun, menntun á þriðja stigi, þriðja stigs menntun
 djembe n. vesturafrísk tromma
-Altaic n. altaíska, altaísk tungumál
+Altaic l. altaískur; n. altaíska, altaísk tungumál
 technophobe n. tæknifælin manneskja, manneskja sem óttast tækni
 technophobia n. tæknifælni, ótti við tækni
 ante- fsk. for-, fyrir-, á undan (sjá t.d. %[antebellum]%, %[antediluvian]%)
@@ -13711,15 +13711,15 @@ stratigraphy n. jarðlagafræði; jarðlagaskipan
 stratigrapher n. jarðlagafræðingur
 stratigraphic l. jarðlagafræðilegur, jarðlaga-
 velcro n. riflás
-nom de plume n. skáldanafn, pennanafn
-paradisial l. sjá %[paradisical]%
-paradisical l. sjá %[paradisical]%
+nom de plume n. skáldanafn, pennanafn (úr frönsku)
+paradisial l. sjá %[paradisiacal]%
+paradisical l. sjá %[paradisiacal]%
 overexplain s. útskýra í óhóflega miklum smáatriðum, ofútskýra
 South Georgia n. Suður-Georgía (eyja í Suður-Atlantshafi); suðurhluti Georgíufylkis í Bandaríkjunum; suðurhluti (landsins) Georgíu
 septal l. skilrúms-, skilveggs-
 septile l. sjá %[septal]%
 Catharism n. katarismi (sértrúarstefna á miðöldum)
-overexert n. ofreyna, reyna of mikið (á sig)
+overexert s. ofreyna, reyna of mikið (á sig)
 overexertion n. ofreynsla
 odeon n. leikhús; hljómleikahús; forngrískt eða rómverskt leikhús
 concert hall n. hljómleikahús, tónleikahús, tónleikahöll

@@ -223,15 +223,26 @@ def check_bracket_use(line: str, pn: str, ln: int):
         warn("~ char outside brackets", pn, ln)
 
 
+# Entries permitted to reference themselves. Yes, really.
+SELF_REF_ALLOWED = frozenset(["recursion"])
+
+
 def check_intradict_refs(line: str, pn: str, ln: int):
-    """Make sure all intra-dictionary references exist."""
+    """Make sure all intra-dictionary references exist and point elsewhere.
+
+    A self-reference resolves fine -- the target is the entry itself -- so it
+    slips past the existence check above while leaving a link that goes nowhere.
+    """
     if "%[" not in line:
         return
 
+    (entry, _) = parse_line(line)
     words_matched = re.findall(r"%\[(.+?)\]%", line)
     for w in words_matched:
         if w not in ALL_DICT_WORDS:
             warn(f"Intra-dictionary reference to non-existent word {w}", pn, ln)
+        elif w == entry and entry not in SELF_REF_ALLOWED:
+            warn(f"Self-referencing cross-reference: {entry}", pn, ln)
 
 
 def check_headword_punctuation(line: str, pn: str, ln: int):
