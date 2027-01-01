@@ -2270,7 +2270,7 @@ proud l. stoltur, drambsamur, dramblátur; hreykinn; skrautlegur, fagur, tignarl
 provable l. sannanlegur
 prove s. sanna, prófa; reyna; sýna; sannast; reynast; sýna sig; [~ true] reynast sannur
 provedore n. bryti
-proven l. sannaður; [not ~] ósannaður
+proven l. sannaður; reyndur; [not ~] ósannaður
 provenance n. uppruni
 provender n. þurrt skepnufóður (svo sem hey og korn)
 proverb n. málsháttur; spakmæli; orðskviður

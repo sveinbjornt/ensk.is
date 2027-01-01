@@ -640,7 +640,6 @@ artisanship
 ceremonialism
 contender
 megalithic
-demiurgic
 post-mortem
 interpersonal
 recap
@@ -658,7 +657,6 @@ grid
 tortilla
 self-deprecation
 arcane
-medicine man
 wicca
 decentralisation
 decentralization
@@ -673,7 +671,6 @@ neutralization
 sidestep
 reconstitute
 skyrocket
-beachfront
 chartalism
 autostereogram
 internalize
@@ -685,14 +682,10 @@ underemployment
 overemployment
 absorber
 beltway
-roomful
 backstop
-distributional
-monetize
 monetizing
 monetization
 shutdown
-soundbite
 overfill
 loanable
 voilà
@@ -702,8 +695,6 @@ lifeline
 liberalization
 lockbox
 ironic
-demonization
-demonisation
 boomer
 baby boomer
 zoomer
@@ -777,7 +768,6 @@ ritualization
 derealization
 bridgehead
 telex
-secretarial
 demobilize
 demobilization
 intellectualism
@@ -798,7 +788,6 @@ sociologism
 liberationist
 desegregate
 desegregation
-intranational
 advisability
 reexamine
 defector
@@ -821,7 +810,6 @@ flashpoint
 nonprofit
 majoritarian
 hardball
-undercut
 exceptionalism
 locational
 stymy
@@ -839,7 +827,6 @@ relearn
 synthesize
 realign
 self-improvement
-striver
 epigone
 particularistic
 personalism
@@ -851,7 +838,6 @@ constitutionalist
 sociopolitical
 diehard
 catechismic
-unproven
 tokenism
 overreliance
 point-blank
@@ -859,20 +845,15 @@ initiator
 tamp
 cahoot
 cahoots
-ipso facto
 reestablishment
 reemergence
 exoticism
 reengage
-opportunistically
-squelch
-squelched
 survivable
 materiel
 reinstitute
 scratchy
 honorarium
-absurdist
 commercialism
 daft (endurskoða)
 daftness
@@ -911,7 +892,6 @@ tidbit
 relive
 maverick
 judgemental
-bog-standard
 nutter
 aspirational
 soteriology
@@ -7077,3 +7057,9 @@ Ovidian
 Virgilian
 dispirit (endurskoða)
 deanlet
+obscured
+forsaker
+unearthing
+interjected
+cockily
+mellowing
