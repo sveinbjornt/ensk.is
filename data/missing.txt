@@ -145,9 +145,9 @@ readjustment
 repeating
 imposed
 involved
+warranted
 unwarranted
 checkpoint
-antiglobalization
 nativist
 nativistic
 reinvolve
@@ -182,7 +182,6 @@ nerve-racked
 identifiable
 regimentation
 good-tempered
-goose-step
 parvenu
 functionless
 highbrow
@@ -313,7 +312,6 @@ carnivalesque
 liaison
 chancellery
 momentarily
-tightrope
 accommodationist
 reconstitution
 redirect
@@ -376,14 +374,12 @@ melodramatics
 strategist
 capitulary
 raider
-eremitism
 stylite
 template
 hilltop
 supportive
 unsupportive
 traditionalist
-plainlands
 wartime
 cachet
 farmable
@@ -434,7 +430,6 @@ louche
 loucheness
 rearrangement
 fizzy
-curbside
 wipeout
 manipulative
 overdrive
@@ -495,6 +490,7 @@ self-indulgence
 custodial
 scholarliness
 overprescription
+budget (endurskoða)
 budgetary
 faeculent
 incremental
@@ -537,9 +533,7 @@ rehabilitative
 anticipatory
 thrombosis
 thrombosal
-contractual
 expressed
-shortcut
 desirability
 unproblematic
 winnable
@@ -589,9 +583,6 @@ generalist
 counter-intuitive
 acromesomelic
 exotica
-competitiveness
-counterargument
-sometime
 outlier
 evolutionism
 faraway
@@ -5635,7 +5626,6 @@ haymow
 manus
 cephalitis
 wideband
-querier
 skimming
 tabularize
 tabularise
@@ -5899,7 +5889,6 @@ cyclosporiasis
 seeding
 lavatorial
 scrotal
-bootlick
 highlighter
 simmering
 poxy
@@ -6199,7 +6188,6 @@ weenie
 huskiness
 reigning
 lavation
-tactual
 penny-pincher
 penny-pinching
 hike (endurskoða)
@@ -7055,11 +7043,44 @@ goldbricking
 warriorlike
 Ovidian
 Virgilian
+Martial
 dispirit (endurskoða)
 deanlet
 obscured
 forsaker
-unearthing
 interjected
 cockily
 mellowing
+adrenochrome
+shedder (endurskoða)
+counterpunch
+tabulator
+tabulatory
+detent
+shareowner
+lissomeness
+indigotin
+anil
+defoliated
+planless
+flooded
+swaggering
+fiddling
+delineated
+sanely
+canescent
+incanescent
+leveraging
+decertify
+homebuilder
+gumshield
+sustainment
+postiche
+candent
+incandent
+enlistee
+adduct
+deice
+deicer
+measuredly
+Murphy

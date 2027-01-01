@@ -312,8 +312,9 @@ bedeck s. þekja, prýða
 bedew s. döggva, væta
 bedim s. myrkva (augun, sálina)
 bedizen s. glysbúa, dubba
-Bedlam n. vitfirringaspítali í Lundúnum; glundroði, vitfirring
-Bedlamite n. vitfirringur; l. vitskertur, vitfirrtur
+Bedlam n. vitfirringaspítali í Lundúnum
+bedlam n. glundroði, vitfirring
+bedlamite n. vitfirringur; l. vitskertur, vitfirrtur
 Bedouin n. Bedúíni
 bedust s. gera rykugan
 bedraggle s. ata, káma
@@ -604,7 +605,7 @@ bisque n. ógljáð postulín; e.k. súpa
 bissextile n. hlaupár
 bistoury n. skurðarhnífur, læknishnífur
 bit n. biti, munnbiti ([dainty ~]); ögn; [~ by ~] smám saman; [give a ~ of one's mind] tala hreinskilnislega; [not a ~] ekki ögn, alls ekki; [wait a ~] bíddu dálítið; [every ~ as] alveg eins/jafnmikið og; beislisstangir; mél (í beisli); skegg (á lykli); hefiltönn; biti (minnsta eining í tvíundakerfi); s. beisla, leggja (beisli) við
-bitch n. tík; tæfa; s. kvarta, væla
+bitch n. tík; tæfa; leiðindakerling (óforml.); s. kvarta, væla, nöldra (óforml.)
 bite s. bita; bíta í; (um fisk) taka beitu; hrífa (um akkeri); [~ the dust/ground] falla og deyja; [~ one's lips] bíta í varirnar; n. bit; íbit, hrif; munnbiti
 biting l. bítandi; ramur, beiskur; nístandi, sárkaldur; napur, sáryrtur
 bitter l. beiskur; sár, bitur; n. beiskt enskt öl

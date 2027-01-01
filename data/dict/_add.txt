@@ -13783,8 +13783,9 @@ unproved l. ósannaður
 unproven l. ósannaður; óreyndur
 striver n. metnaðarfullur maður, metorðagjarn maður; dugnaðarforkur, atorkumaður
 undercut s. undirbjóða (um verð); grafa undan, kippa fótum undan, höggva undan; höggva að neðan
-intranational l. innlendur, innlenskur, innanlands-
+intranational l. innlendur, innlenskur, innanlands- (gagnstætt %[international]%)
 private secretary n. einkaritari
+personal secretary n. einkaritari
 secretarial l. ritara-, skrifara-
 demonization n. það að mála (e-n eða e-ð) upp sem djöful
 demonisation n. sjá %[demonization]%
@@ -13796,3 +13797,46 @@ beachfront n. strandlengja; [~ property] fasteign við ströndina
 medicine man n. töfralæknir (hjá frumbyggjum Norður-Ameríku)
 demiurgic l. heimssmiðs- (sjá %[demiurge]%); undirgoðs-
 sarcastically ao. kaldhæðnislega
+unearthing n. uppgröftur
+anti-globalization n. andstaða við hnattvæðingu
+goose-step s. ganga gæsagang (ganga án þess að beygja hnén)
+tightrope n. strekkt lína eða reipi (í loftfimleikum)
+eremitism n. einsetulíf, einsetulifnaður
+plainlands nft. sléttur
+curbside n. svæði við gangstéttarbrún; l. við gangstéttarbrún, við kantstein
+shortcut n. styttri leið; auðveldari leið; flýtileið, flýtivísir (í tölvuviðmótum)
+contractual l. samnings-, samninga-, er varðar samning(a)
+competitiveness n. samkeppnishæfni
+counterargument n. mótrök, gagnrök, andmæli
+sometime ao. einhvern tímann ([let's meet up ~]); l. fyrrum, fyrrverandi (forn.)
+high-resolution l. með háa upplausn (um t.a.m. tölvuskjái)
+high-res n. stytt. á %[high-resolution]%
+eremitic l. sjá %[eremitical]%
+coenobitic l. sjá %[cenobitic]%
+coenobitical l. sjá %[cenobitical]%
+wooly l. sjá %[woolly]%
+convexness n. sjá %[convexity]%
+mixable l. blandanlegur, sem hægt er að blanda
+dissymmetry n. asymmetry
+crazily ao. brjálæðislega, geðveikislega, á geðbilaðan hátt
+insanely ao. brjálæðislega, geðveikislega, á geðbilaðan hátt
+virulency n. sjá %[virulence]%
+tactual l. sjá %[tactile]%
+interfering l. afskiptasamur (sjá %[interfere]%)
+bootlick s. smjaðra, sleikja sér upp við; n. undirlægja, smjaðrari
+oxidise s. sjá %[oxidize]%
+phrasing n. orðun, orðalag
+underhanded l. undirförull, sviksamlegur, lævís
+underhandedly ao. undirförlslega, á undirförulan hátt, sviksamlega
+underhandedness n. undirferli, sviksemi, lævísi
+grey-headed l. sjá %[gray-headed]%
+gray-headed l. gráhærður
+longanimity n. þolinmæði, stilling; umburðarlyndi
+longanimous l. þolinmóður; umburðarlyndur
+antemortem l. fyrir dauða(nn) ([he made an ~ confession])
+dementedly ao. vitfirringslega
+tiresomeness n. leiðindi
+night-robe n. sjá %[nightgown]%
+nightie n. sjá %[nightgown]%
+nighty night uh. góða nótt! (óforml. barnamál)
+querier n. spyrjandi, spyrill

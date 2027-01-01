@@ -814,10 +814,10 @@ sharp l. beittur; hvass, skarpur, næmur (um heyrn); snarpur; harður; skarpskyg
 sharpen s. hvessa, brýna; ydda; setja skafla á skeifu; skaflajárna; auka, herða; verða hvass (beittur)
 sharpener n. svikari, hrappur; yddari ([pencil ~])
 sharply ao. snarplega; harðlega; ákaft
-sharpness n. hvassleiki; skarpskyggni; harka, ákafi
+sharpness n. hvassleiki, skerpa; skarpskyggni; næmni (um heyrn); harka, ákafi
 sharpset l. hungraður
-sharp-sighted l. hvasseygur
-sharp-witted l. skarpvitur
+sharp-sighted l. hvasseygur, fráneygður
+sharp-witted l. skarpvitur, skarpgáfaður, skarpgreindur, skarpur, beittur í hugsun
 shatter s. brjóta (sprengja) í sundur; spilla, skemma; rugla (vitið); brotna, molast
 shattery l. stökkur, brothættur
 shave s. raka; skafa; strjúkast við; sneiða niður; féfletta; raka sig; n. þunn sneið; rakstur; girðisjárn; [a close ~] nauðuleg undankoma; [it was a close (near) ~] hurð skall nærri hælum
@@ -831,13 +831,14 @@ she fn. hún
 she-cat n. læða
 sheaf n. kornbundin; bindi, kippa; s. binda bundin
 shealing n. skýli, kofi
-shear s. rýja, klippa ([~ a sheep]); klippa lóna af ([~ cloth]); féfletta; n. klipping; ft. stór skæri
-shearer n. (sauða)klippari
+shear s. rýja, klippa ([~ a sheep]); klippa lóna af ([~ cloth]); féfletta; n. klipping
+shears nft. stór skæri
+shearer n. klippari, sauðaklippari
 shearing n. klipping ([sheep-~])
 shearling n. veturgömul kind
 sheath n. slíður, skeiðar; [what is a sword without the ~ that protects it]
 sheathe s. slíðra, láta í skeiðar; klæða (skip) málmþynnum
-sheathing n. (málm)-þynnur utan á skipsskrokk
+sheathing n. (málm)þynnur utan á skipsskrokk
 sheave n. tríssuhjól
 shed s. hella út (blóði, tárum); fella (blöð, fjaðrir, tennur, horn); [the serpents ~ their skin] hleypa hömum; [a covering of oiled cloth ~s water] vatnið hrín ekki á, hripar af olíudúk; n. byrgi, skýli; kofi; úthelling (sbr. %[bloodshed]%); vatnaskil, vörp (sbr. %[watershed]%)
 shedder n. úthellari
@@ -2312,7 +2313,7 @@ stillborn l. fæddur andvana ([a ~ child])
 stillness n. kyrrð, ró
 stilt n. gangstöng
 stilted l. íburðarmikill, tígulegur (um orðfæri)
-stimulant l. hressandi, æsandi, örvandi; n. örvandi lyf, hressingarlyf; örvun, hvöt
+stimulant l. hressandi, æsandi, örvandi; n. örvandi lyf, örvandi efni, hressingarlyf; örvun, hvöt
 stimulate s. örva; hressa; hvetja, eggja
 stimulative l. eggjandi, hvetjandi, örvandi
 stimulation n. hvatning, örvun
