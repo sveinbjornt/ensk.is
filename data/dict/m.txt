@@ -684,14 +684,14 @@ meteorology n. veðurfræði
 meter n. metri (lengdarmál, mælieining); mælari ([coal ~]); mælir ([gas~, thermo~, baro~]); mál
 meterage n. mæling
 metheglin n. mjöður
-methinks s. mér virðist, mér þykir
+methinks s. mér virðist, mér þykir, mér sýnist
 method n. háttur, aðferð; regla; [~ of safety] frelsunarvegur
 methodic l. samkvæmur réttri aðferð, vísindalegur
 methodical l. samkvæmur réttri aðferð, vísindalegur
 Methodism n. kenning Meþódista
 Methodist n. Meþódisti
 methodize s. koma fastri reglu á; koma (e-u) haganlega fyrir
-methought s. mér virtist, mér þótti (þátíð af [methinks])
+methought s. mér virtist, mér þótti, mér sýndist (þátíð af [methinks])
 metonymy n. nafnskipti, nafnhvörf; merkingarskipti (þegar einhver eiginleiki fyrirbæris er hafður um fyrirbærið sjálft)
 metre n. bragarháttur; metri (lengdarmál, mælieining)
 metric l. metra- ([~ measure, ~ system]); n. bragfræði

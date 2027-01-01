@@ -1166,7 +1166,6 @@ grungy
 perishability
 imperishability
 responsiveness
-snazzy
 decivilization
 expansionary
 snark
@@ -3597,7 +3596,6 @@ peekaboo
 hangup
 hang-up
 rematch
-wonky
 banger
 headbanger
 normatively
@@ -7084,3 +7082,4 @@ deice
 deicer
 measuredly
 Murphy
+papped

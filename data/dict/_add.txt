@@ -1603,7 +1603,7 @@ USA nft. Bandaríki Norður-Ameríku (BNA), Bandaríkin (sks. á %[United States
 US nft. Bandaríkin (sks. á %[United States]%)
 UK n. Bretland (sks. á %[United Kingdom]%)
 USSR n. Sovétríkin (sks. á [Union of Soviet Socialist Republics], enska heiti Sovétríkjanna)
-us fn. andlagsfall af %[we]%, okkur; [this concerns all of ~] þetta varðar okkur öll
+us fn. okkur (andlagsfall af %[we]%); [this concerns all of ~] þetta varðar okkur öll
 congressman n. þingmaður (á löggjafarþingi Bandaríkjanna)
 Java n. eyja í Indónesíu; kaffidrykkur; forritunarmál
 catalog n. sjá %[catalogue]%
@@ -13840,3 +13840,20 @@ night-robe n. sjá %[nightgown]%
 nightie n. sjá %[nightgown]%
 nighty night uh. góða nótt! (óforml. barnamál)
 querier n. spyrjandi, spyrill
+wonky l. gallaður, bilaður, sem virkar ekki sem skyldi (óforml.); rangur, skakkur, óstöðugur, afbrigðilegur (óforml.)
+snazzy l. flottur, smart, glæsilegur (óforml.)
+off-centre l. utan miðju; sérvitur; úr jafnvægi
+unhappily ao. óhamingjusamlega ([~ married]); því miður ([~, he passed away some time ago])
+discourteously ao. dónalega, ókurteislega ([we were treated most ~])
+disagreeably ao. á ógeðfelldan máta; óþægilega; erfiðlega
+disastrously ao. hörmulega, hræðilega ([things are going ~])
+unpleasantly ao. óskemmtilega, óþægilega ([it took us ~ by surprise])
+unkindness n. ill framkoma, vonska, óvinsemd, óvingjarnlegheit
+unevenly ao. ójafnt, á ójafnan máta, ójafnlega; upp og ofan ([things are going ~])
+me fn. mig, mér, mín (sjá %[I]%)
+those fn. þeir, þær, þau; [~ people] þetta fólk (þarna)
+whom fn. hverjum (andlagsfall af %[who]%)
+whomever fn. hverjum sem (andlagsfall af %[whoever]%)
+whomsoever fn. hverjum þeim sem (andlagsfall af %[whosoever]%)
+yourselves fn. þið sjálfir, þið sjálfar, þið sjálf, ykkur (ft. af %[yourself]%)
+them fn. þá, þær, þau, þeim, þeirra (andlagsfall af %[they]%)
