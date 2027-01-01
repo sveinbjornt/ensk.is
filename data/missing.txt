@@ -3454,7 +3454,6 @@ anthology (endurskoða)
 anthrax (endurskoða)
 blight (endurskoða)
 bull's-eye (endurskoða)
-reflectivity
 evangelist (endurskoða)
 Whig history
 affliction (endurskoða)
@@ -3680,14 +3679,12 @@ rutilant
 digitized
 guenon
 materiality (endurskoða)
-euchre
 apostoless
 recommended
 colorectal
 saucerful
 recuse
 recused
-apographic
 ju-jitsu
 naturism
 achy
@@ -7076,3 +7073,7 @@ sambo
 sedentary pastoralism
 goldbricking
 warriorlike
+Ovidian
+Virgilian
+dispirit (endurskoða)
+deanlet

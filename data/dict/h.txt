@@ -464,22 +464,22 @@ herculean l. tröllefldur, tröllaukinn; stórkostlegur
 herd n. hjörð (einkum stórgripa-); flokkur, hópur (af mönnum); s. flykkjast saman, safnast í flokka; safna; hirða (skepnur)
 herdsman n. hirðir, hjarðmaður, fjárhirðir
 here ao. hér; hingað; [~ and there] hér og þar
-hereabout ao. hér í kring, hér í grenndinni
+hereabout ao. sjá %[hereabouts]%
 hereabouts ao. hér í kring, hér í grenndinni
-hereafter ao. hér eftir, héðan í frá; í öðru lífi; n. annað líf
+hereafter ao. hér eftir, héðan í frá; í öðru lífi; n. annað líf ([in the ~])
 hereat ao. við þetta, sakir þessa
 herein ao. hér í, í þessu
 hereby ao. hér með, með þessu, af þessu
 heretofore ao. áður, fyrrum; hingað til; [as ~] eins og hingað til, eins og að undanförnu
 hereupon ao. hér eftir, eftir þetta
-hereditable l. arfgengur
+hereditable l. sjá %[heritable]%
 hereditament n. arfur, erfð
 hereditary l. arfgengur, sem gengur í erfðir, erfða-
 heredity n. arfgengi
 heresy n. villutrú
 heretic n. villutrúarmaður
 heretical l. villutrúar-
-heritable l. sem gengur í erfðir, arfgengur, erfða-
+heritable l. arfgengur, sem gengur í erfðir, erfða-
 heritage n. arfur, arfleifð, erfðafé
 heritance n. arfur
 hermaphrodite l. tvíkynjaður; tvítóla; n. tvíkynja vera
@@ -648,14 +648,14 @@ hoaxer n. gabbari
 hob n. rusti, durtur; álfur
 hobble s. stinga við, haltra; hefta (hest); n. helti; hnapphelda; klípa
 hobbledehoy n. piltur, lausagopi
-hobby n. áhugamál, áhugaefni; kappsmál; fálkategund; lítill hestur; reiðprik barna
+hobby n. áhugamál, áhugaefni, hobbí; kappsmál; fálkategund; lítill hestur; reiðprik barna
 hobbyhorse n. lítill hestur; reiðprik; tréhestur
-hobgoblin n. púki; grýla; glettinn álfur
-hobnail n. sóla- eða hælnagli; sveitakarl, búri
+hobgoblin n. púki; glettinn álfur
+hobnail n. hælnagli, sólanagli; sveitakarl, búri
 hobnailed l. seymdur ([~ boots]); búralegur
 hobnob s. skeggræða (við [with]); drekka saman
 hock n. öklaliður á afturfæti; mjóendinn á svínslæri; Rínarvín
-hockey n. hokkí (e.k. knattleikur)
+hockey n. hokkí (knattleikur)
 hocus s. gabba, leika á e-n; láta ólyfjan í (drykk); byrla e-m eiturdrykk
 hocus-pocus n. sjónhverfingamaður; sjónhverfingar, brögð; s. gera sjónhverfingar; leika á
 hod n. kalktrog
@@ -690,7 +690,7 @@ hollow l. holur (innan); dimmur, djúpur (um hljóð); alger, fullur ([to gain a
 hollow-eyed l. sokkineygður, inneygður
 hollow-hearted l. óáreiðanlegur, fláráður
 hollowness n. holleiki; tómleiki; fláræði
-holly n. sígrænt tré með þyrnóttum blöðum
+holly n. kristþyrnir (sígrænt tré með þyrnóttum blöðum)
 holm n. hólmi; frjósamt flatlendi meðfram ám
 holm oak n. sígræn eik
 holograph n. eiginhandar ([~ deed]), eiginhandarrit
