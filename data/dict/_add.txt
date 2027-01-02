@@ -1175,7 +1175,7 @@ photocopier n. ljósritunarvél
 behavioural l. atferlis-, hegðunar-
 behavioral l. sjá %[behavioural]%
 technocracy n. tækniveldi
-technocrat n. tækniveldismaður, kerfiskarl; tækniveldissinni
+technocrat n. tækniveldismaður, kerfiskarl, kerfismaður; tækniveldissinni
 nightlife n. næturlíf, djamm
 annoying l. pirrandi, ergjandi, truflandi
 supervision n. eftirlit, yfirsjón, umsjón, yfirumsjón
@@ -4098,7 +4098,7 @@ parametric l. stikaður, stikabundinn, stika-
 bureaucratic l. skrifræðislegur, skrifræðis-; [~ nonsense] skrifræðisrugl
 ostracization n. útskúfun; skeljardómur í Aþenu til forna
 parasitism n. sníkjulíf, sníkjulífi, sníkjudýrslíf
-apparatchik n. kerfiskarl, opinber starfsmaður, ríkisstarfsmaður
+apparatchik n. kerfiskarl, kerfismaður (í Sovétríkjunum, í stjórnsýslunni)
 diagnostician n. greinandi, sjúkdómsgreinandi
 subfield n. undirsvið; undirsvæði
 dysplasia n. misvöxtur, rangvöxtur
@@ -5297,7 +5297,7 @@ spacial l. sjá %[spatial]%
 drugged-out l. útúrdópaður, undir áhrifum (sterkra) lyfja
 druggie n. dópisti, lyfjafíkill
 corvid n. hröfnungur, fugl af sporfuglaætt; l. hröfnunga-
-mayo n. stytt. á %[mayonnaise]%
+mayo n. majones (stytt. á %[mayonnaise]%)
 myelopathy n. mænukvilli, beinmergskvilli
 gardenia n. geislamaðra
 spatiotemporal l. tímarúms-, rúmtíma-
@@ -13857,3 +13857,10 @@ whomever fn. hverjum sem (andlagsfall af %[whoever]%)
 whomsoever fn. hverjum þeim sem (andlagsfall af %[whosoever]%)
 yourselves fn. þið sjálfir, þið sjálfar, þið sjálf, ykkur (ft. af %[yourself]%)
 them fn. þá, þær, þau, þeim, þeirra (andlagsfall af %[they]%)
+goodwilled l. góðviljaður
+music theory n. tónfræði
+power plant n. orkuveita, raforkuveita
+top-down l. (stýrt, sprottið) ofan frá
+bottom-up l. (stýrt, sprottið) neðan frá
+deep-seated l. djúptækur, djúpstæður, rótgróinn
+footie n. fótbolti (óforml. breskt slangur)

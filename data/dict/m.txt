@@ -897,7 +897,7 @@ mischief n. skaði, tjón, brell, spellvirki; mein, hrekkur, óskundi; skemmdir;
 mischievous l. hrekkjóttur; skaðlegur; illgjarn
 mischievousness n. hrekkvísi; skaðsemi; illgirni
 miscible l. blandanlegur
-misconceive s. misskilja, rangskilja, vanhugsa
+misconceive s. misskilja, rangskilja; vanhugsa
 misconception n. misskilningur, ranghugmynd, vanhugsun
 misconduct n. ill hegðun, vanhegðun, misferli; röng aðferð; yfirsjón; s. stýra illa eða ranglega; [~ oneself] hegða sér ranglega
 misconjecture s. giska skakkt á; n. skökk eða röng ágiskun
@@ -1430,9 +1430,9 @@ muse s. vera að hugsa (um [on, upon]); hugleiða (með sjálfum sér); vera sok
 museful l. hugsandi, sokkinn í hugsanir
 museum n. safn; fornminjasafn ([antiquarian ~]); listasafn; gripasafn
 mush n. maísgrautur
-mushroom n. ætisveppur; uppskafningur; [spring up like ~s] spretta upp eins og gorkúlur
-music n. söngur; sönglist, tónlist, hljómlist; hljóðfærasláttur; hljómfegurð; [set a poem to ~] semja lag við kvæði; [face the ~] taka afleiðingunum af gjörðum sínum
-musical l. sönglegur; lagvís, söngvís; hljómfagur
+mushroom n. ætisveppur; uppskafningur; [spring up like ~s] spretta upp eins og gorkúlur; s. spretta upp (eins og gorkúlur)
+music n. tónlist, hljómlist; hljóðfærasláttur; hljómfegurð; [set a poem to ~] semja lag við kvæði; [face the ~] taka afleiðingunum af gjörðum sínum
+musical l. tónlistar-; sönglegur; lagvís, söngvís; hljómfagur; n. söngleikur
 music book n. nótnabók
 music box n. spiladós
 music hall n. söng- og dansleikahús

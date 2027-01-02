@@ -1131,7 +1131,7 @@ planish s. fletja (slétta) málm (með smáhöggum)
 plank n. fjöl, planki, þykkt borð; s. leggja planka í, þilja (klæða) með plönkum; [~ a ship] klæða skip (utanvert)
 planking n. plankalagning
 planner n. sá sem gerir áætlun, leggur á ráðin um e-ð, t.d. fyrirtæki
-plant n. planta, jurt; vöxtur, gróður; s. planta, gróðursetja, setja niður; [~ colonies] stofna nýlendur
+plant n. planta, jurt; vöxtur, gróður; veita (t.d. %[power plant]%); s. planta, gróðursetja, setja niður; [~ colonies] stofna nýlendur
 plantation n. plantekra; gróðursetning
 planter n. gróðursetjari; plantari; plantekrueigandi
 plantain n. bananatré; bananaávöxtur
