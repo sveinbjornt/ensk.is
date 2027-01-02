@@ -8905,7 +8905,7 @@ Eurovision n. söngvakeppni evrópskra sjónvarpsstöðva ([Eurovision Song Cont
 cycling n. hjólreiðar
 rowing n. róður; l. róðurs- ([~ team, competition])
 pentathlon n. fimmtarþraut (íþrótt)
-skiing n. skíðaíþróttir, að fara á skíði
+skiing n. skíðaíþróttir; að fara á skíði ([go ~ in the Alps])
 biathlon n. skíðaskotfimi (íþrótt)
 curling n. krulla (íþrótt)
 breakdancing n. breikdans
@@ -13864,3 +13864,9 @@ top-down l. (stýrt, sprottið) ofan frá
 bottom-up l. (stýrt, sprottið) neðan frá
 deep-seated l. djúptækur, djúpstæður, rótgróinn
 footie n. fótbolti (óforml. breskt slangur)
+yeller n. kallari; sá sem geltir (sjá %[yell]%); hávaðaseggur
+public space n. opinbert rými, almannarými, opinber vettvangur
+public sphere n. opinber vettvangur
+yo uh. sæll! (óforml.); hey!, heyrðu! (óforml.)
+dishonestly ao. óheiðarlega
+political party n. stjórnmálaflokkur
